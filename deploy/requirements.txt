@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+numpy
+sentence-transformers
+pymupdf
+beautifulsoup4
+openai
+httpx
+python-dotenv
+pytest
