@@ -3,11 +3,13 @@ API FastAPI pour l'assistant RAG Niveau 2.
 Lancement : python -m uvicorn app:app --app-dir src --port 3000
 """
 
-from fastapi import FastAPI
+from fastapi import FastAPI, Request
 from pydantic import BaseModel
 from assistant import repondre
+from journal import installer_journal
 
 app = FastAPI(title="Assistant RAG Niveau 2")
+installer_journal(app, "assistant")
 
 
 class QuestionRequest(BaseModel):
@@ -20,6 +22,8 @@ def health():
 
 
 @app.post("/ask")
-def ask(req: QuestionRequest):
+def ask(req: QuestionRequest, request: Request):
     """Pose une question et reçoit une réponse sourcée."""
-    return repondre(req.question)
+    resultat = repondre(req.question)
+    request.state.resultat = {"answer_status": resultat["statut"], "llm": resultat["llm"]}
+    return resultat

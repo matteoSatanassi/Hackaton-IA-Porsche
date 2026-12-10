@@ -1,0 +1,14 @@
+[Unit]
+Description=ECR RAG API
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=coder
+WorkingDirectory=/home/coder/Hackaton-IA-Porsche
+ExecStart=/home/coder/Hackaton-IA-Porsche/.venv/bin/python -m uvicorn api:app --app-dir src --host 127.0.0.1 --port 8000 --no-access-log
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

@@ -1,7 +1,9 @@
 from fastapi import FastAPI
+from journal import installer_journal
 from search import search
 
 app = FastAPI(title="ECR RAG")
+installer_journal(app, "rag")
 
 @app.get("/health")
 def health():
