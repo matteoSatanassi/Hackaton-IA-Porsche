@@ -16,7 +16,7 @@ RAG_URL = os.environ.get("RAG_URL", "http://localhost:8000")
 SEUIL_CONFIANCE = float(os.environ.get("SEUIL_CONFIANCE", "0.40"))
 
 
-def repondre(question: str) -> dict:
+def repondre(question: str, voiture: str | None = None, categorie: str | None = None) -> dict:
     """
     Traite une question de bout en bout.
 
@@ -41,7 +41,7 @@ def repondre(question: str) -> dict:
 
     # --- a. Appel au RAG ---
     try:
-        resp = httpx.get(f"{RAG_URL}/search", params={"q": question, "k": 5}, timeout=30)
+        resp = httpx.get(f"{RAG_URL}/search", params={"q": question, "k": 5, "voiture": voiture, "categorie": categorie}, timeout=30)
         resp.raise_for_status()
         data_rag = resp.json()
     except Exception as e:
