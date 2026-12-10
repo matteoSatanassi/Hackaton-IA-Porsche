@@ -31,8 +31,9 @@ python -m pytest tests/test_n0.py -v -s
 python src/meta.py
 ```
 
-Les tests vérifient le port SSH local, les 131 fichiers sources, la lecture
-d'un fichier Markdown et la réponse du LLM principal. Le contrôle des
+Les tests vérifient les 131 fichiers sources, la lecture d'un fichier Markdown
+et la réponse du LLM principal. Définir `PROD_HOST` pour tester le port SSH
+de la VM de production. Le contrôle des
 références peut afficher un avertissement ou être ignoré si le fichier de
 questions manque. L'inventaire affiche les catégories et des métadonnées
 déduites des noms de fichiers.
@@ -66,11 +67,18 @@ affiche aussi le rang de la première source attendue pour chaque question.
 python src/extract.py && python src/index.py
 ```
 
-L'extraction met en cache les textes par empreinte du fichier source.
-Les transcriptions PNG seront recalculées lors de la première construction
-avec ce cache. Si l'extraction échoue, elle affiche les fichiers concernés
+L'extraction met en cache les transcriptions PNG par empreinte du fichier source.
+Si l'extraction échoue, elle affiche les fichiers concernés
 et termine avec un code d'erreur. L'indexation publie les nouveaux passages
 et vecteurs ensemble quand la génération est terminée. Redémarrer l'API
 pour charger l'index publié et relancer les tests N1. Les artefacts générés
 restent locaux. Pour une reconstruction isolée, définir `RAG_DATA_DIR`
 avec un répertoire dédié et conserver cette variable pour l'API et les tests.
+
+Les nouveaux passages suivent les sections et conservent les lignes des tableaux.
+Les en-têtes fournissent les références, dates, révisions et véhicules. Pour comparer
+les tailles de passage, définir TAILLE_CHUNK avant l'extraction (1000 par défaut).
+La recherche hybride pondère la fiabilité et les révisions remplacées. Définir
+BONUS_PROCEDURE=1 avant de lancer l'API ou les tests pour comparer l'ancien bonus.
+L'index fourni reste utilisable. Reconstruire l'index pour activer le nouveau
+découpage et compléter ses métadonnées.

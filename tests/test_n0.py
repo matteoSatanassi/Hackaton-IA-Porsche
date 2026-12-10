@@ -1,5 +1,6 @@
 """Tests N0 — Validation environnement."""
 import json
+import os
 import socket
 
 import pytest
@@ -7,12 +8,15 @@ import pytest
 from settings import QUESTIONS
 
 def test_ssh_port_22():
-    """SSH : port 22 accessible."""
+    """SSH : port 22 de la VM définie par PROD_HOST."""
+    hote = os.environ.get("PROD_HOST")
+    if not hote:
+        pytest.skip("PROD_HOST non defini : export PROD_HOST=<ip interne de la VM prod>")
     try:
-        socket.create_connection(("127.0.0.1", 22), timeout=3).close()
-        print("[OK] SSH port 22 ouvert")
+        socket.create_connection((hote, 22), timeout=3).close()
+        print(f"[OK] SSH port 22 ouvert sur la prod ({hote})")
     except Exception as e:
-        pytest.fail(f"[FAIL] SSH port 22 inaccessible : {e}")
+        pytest.fail(f"[FAIL] SSH port 22 de la prod ({hote}) inaccessible : {e}")
 
 
 def test_sources_131_fichiers(sources_dir):

@@ -22,6 +22,7 @@ CATEGORIES = [  # l'ordre compte : la première règle qui matche gagne
                        "couples_serrage", "huiles", "carburant", "liquide", "presentation", "glossaire", "freins_", "batterie", "bougies", "embrayage", "schema", "diagramme", "refroidissement", "note_service"]),
 ]
 
+
 def categorie(nom):
     n = nom.lower()
     for cat, mots in CATEGORIES:
@@ -29,29 +30,26 @@ def categorie(nom):
             return cat
     return "autre"
 
+
+def voitures_dans(texte):
+    t = texte.lower()
+    return [v for v, mots in VOITURES.items() if any(re.search(rf"\b{m}\b", t) for m in mots)]
+
+
 def voiture(nom, contenu=""):
     n = nom.lower()
-    champ = champ_document(contenu, "v[ée]hicules?")
-    if champ:
-        trouvees = [
-            v for v, mots in VOITURES.items()
-            if any(re.search(rf"\b{m}\b", champ.lower()) for m in mots)
-        ]
-        if len(trouvees) == 1:
-            return trouvees[0]
-        if len(trouvees) == len(VOITURES) or re.search(r"\b(tous|toutes)\b", champ.lower()):
+    vehicule = champ_document(contenu, "v[ée]hicules?")
+    if vehicule:
+        trouvees = voitures_dans(vehicule)
+        if len(trouvees) == len(VOITURES) or re.search(r"\b(tous|toutes)\b", vehicule, re.I):
             return "toutes"
         if trouvees:
-            return "non_precise"
-    trouvees = [v for v, mots in VOITURES.items() if any(m in n for m in mots)]
+            return ", ".join(trouvees)
     if "toutes_voitures" in n:
         return "toutes"
-    # Si le contenu mentionne les 3 voitures → "toutes"
-    if contenu:
-        c = contenu.lower()
-        if all(any(m in c for m in mots) for mots in VOITURES.values()):
-            return "toutes"
-    return trouvees[0] if trouvees else "non_precise"
+    trouvees = voitures_dans(n.replace("_", " "))
+    return ", ".join(trouvees) if trouvees else "non_precise"
+
 
 def champ_document(contenu, libelle):
     match = re.search(
@@ -59,7 +57,7 @@ def champ_document(contenu, libelle):
         "\n".join(contenu.splitlines()[:30]),
         re.I | re.M,
     )
-    return match.group(1).strip(" *\t") if match else None
+    return match.group(1).strip().strip("*").strip() if match else None
 
 
 def revision(nom, contenu=""):
@@ -69,16 +67,27 @@ def revision(nom, contenu=""):
     m = re.search(r"rev([A-Z0-9]+)|fiche_([AB])\b", nom, re.I)
     return (m.group(1) or m.group(2)).upper() if m else None
 
-def fiabilite(cat):
+
+def fiabilite(nom, cat):
+    # NOUVEAU : un bulletin correctif (TSB) corrige un manuel -> fiabilite haute
+    if nom.lower().startswith("tsb-"):
+        return "haute"
     return {"note_informelle": "faible", "hors_sujet": "hors_sujet"}.get(cat, "normale")
+
 
 def metadonnees(nom, contenu=""):
     cat = categorie(nom)
-    return {"fichier": nom, "categorie": cat, "voiture": voiture(nom, contenu),
-            "revision": revision(nom, contenu), "fiabilite": fiabilite(cat)}
+    return {
+        "fichier": nom, "categorie": cat, "voiture": voiture(nom, contenu),
+        "revision": revision(nom, contenu), "fiabilite": fiabilite(nom, cat),
+        "reference": champ_document(contenu, r"r[ée]f\.?"),
+        "date": champ_document(contenu, "date"),
+    }
+
 
 if __name__ == "__main__":
     lignes = [metadonnees(p.name) for p in sorted(SOURCES.iterdir()) if p.is_file()]
     for m in lignes:
-        print(f"{m['categorie']:16} {m['voiture']:12} {str(m['revision']):5} {m['fichier']}")
+        print(f"{m['categorie']:16} {m['voiture']:18} {str(m['revision']):5} {m['fichier']}")
     print("\n", Counter(m["categorie"] for m in lignes))
+    print(" voitures :", Counter(m["voiture"] for m in lignes))
