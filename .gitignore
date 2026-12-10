@@ -153,6 +153,10 @@ activemq-data/
 .env
 .envrc
 .venv
+/data/active-index.json
+/data/pending-chunks.jsonl
+/data/indexes/
+/data/text-cache/
 env/
 venv/
 ENV/

@@ -1,6 +1,8 @@
 """Tests N1 — Validation RAG."""
 import pytest
 
+from meta import VOITURES
+
 
 def test_recall_at_5(questions_ref, search_fn):
     """Pour les 20 questions de référence, recall@5 >= 17/20."""
@@ -15,12 +17,14 @@ def test_recall_at_5(questions_ref, search_fn):
             continue
         
         result = search_fn(question, k=5)
-        found_sources = {r["fichier"] for r in result.get("resultats", [])}
+        results = result.get("resultats", [])
+        found_sources = {r["fichier"] for r in results}
         
         # Au moins une source attendue dans les 5 résultats
         if found_sources & expected_sources:
             hits += 1
-            print(f"[OK]   {q['id']}: {question[:60]}")
+            rank = next(i for i, r in enumerate(results, 1) if r["fichier"] in expected_sources)
+            print(f"[OK]   {q['id']} (rang {rank}): {question[:60]}")
         else:
             print(f"[MISS] {q['id']}: {question[:60]}")
             print(f"       Attendu : {expected_sources}")
@@ -67,15 +71,20 @@ def test_cas_limite_question_ambigue(search_fn):
     question = "Comment régler les freins ?"
     result = search_fn(question, k=5)
     
-    # Soit ambigu détecté, soit une seule voiture dans les résultats
-    if "ambigu" in result:
-        print(f"[OK] Ambiguïté détectée : {result['ambigu']}")
-    else:
-        voitures = {r["voiture"] for r in result.get("resultats", [])}
-        if len(voitures) > 1:
-            print(f"[WARN] Ambiguïté non détectée mais {len(voitures)} voitures dans résultats")
-        else:
-            print(f"[OK] Question résolue sans ambiguïté (voiture unique : {voitures})")
+    results = result.get("resultats", [])
+    assert results, "La question ambiguë doit retourner des passages"
+    voitures = {r["voiture"] for r in results if r["voiture"] in VOITURES}
+    if len(voitures) > 1:
+        assert result.get("ambigu"), f"Précision attendue pour les véhicules {voitures}"
+
+
+def test_remplacement_plaquettes_mistral(search_fn):
+    result = search_fn("Comment régler les freins de la Mistral ?", k=5, voiture="Mistral")
+    assert any(
+        row["fichier"] == "remplacement_plaquettes_procedure.md"
+        and "remplacement des plaquettes" in row["texte"].casefold()
+        for row in result.get("resultats", [])
+    )
 
 
 def test_cas_limite_hors_corpus(search_fn):

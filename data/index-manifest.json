@@ -1,0 +1,6 @@
+{
+  "directory": ".",
+  "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "chunks_sha256": "296fafc1920e412cbde7450ba55602f8f4d7fa3b957a59b3de94790b53c7f5af",
+  "vectors_sha256": "1e51d69267f90c364e37f1e574eefb690d3249757cddbd09574ceaedfc2b0e94"
+}

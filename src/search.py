@@ -1,15 +1,20 @@
-import json, re, numpy as np
+import re
+
+import numpy as np
 from sentence_transformers import SentenceTransformer
 
-EMB = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+from index_files import load_index
+from meta import VOITURES
+from settings import EMBEDDING_MODEL
+
 SEUIL = 0.25
 
-chunks = [json.loads(l) for l in open("data/chunks.jsonl", encoding="utf-8")]
-V = np.load("data/vectors.npy")
-modele = SentenceTransformer(EMB)
+chunks, V = load_index()
+modele = SentenceTransformer(EMBEDDING_MODEL)
+if V.shape[1] != modele.get_sentence_embedding_dimension():
+    raise ValueError("Index dimensions do not match the embedding model")
 TEXTES = [c["texte_index"].lower() for c in chunks]
 
-VOITURES = {"Mistral": ["mistral", "m26"], "Sirocco": ["sirocco", "s25"], "Libeccio": ["libeccio", "l24"]}
 VIDES = {"quel", "quelle", "quels", "quelles", "pour", "dans", "avec", "comment", "faire", "sont", "est-ce", "cette"}
 
 def voiture_demandee(q):

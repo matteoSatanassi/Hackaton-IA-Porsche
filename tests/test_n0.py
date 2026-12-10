@@ -1,11 +1,10 @@
 """Tests N0 — Validation environnement."""
 import json
-import os
 import socket
-from pathlib import Path
 
 import pytest
 
+from settings import QUESTIONS
 
 def test_ssh_port_22():
     """SSH : port 22 accessible."""
@@ -55,7 +54,7 @@ def test_llm_principal_repond(llm_client):
 
 def test_21_sources_reference_existent(sources_dir):
     """Les 21 sources citées dans questions_reference_20.json existent."""
-    questions_path = Path("/var/hackaton/questions_reference_20.json")
+    questions_path = QUESTIONS
     
     if not questions_path.exists():
         pytest.skip("questions_reference_20.json introuvable")

@@ -1,4 +1,7 @@
 import re
+from collections import Counter
+
+from settings import SOURCES
 
 VOITURES = {"Mistral": ["mistral", "m26"], "Sirocco": ["sirocco", "s25"], "Libeccio": ["libeccio", "l24"]}
 
@@ -28,6 +31,18 @@ def categorie(nom):
 
 def voiture(nom, contenu=""):
     n = nom.lower()
+    champ = champ_document(contenu, "v[ée]hicules?")
+    if champ:
+        trouvees = [
+            v for v, mots in VOITURES.items()
+            if any(re.search(rf"\b{m}\b", champ.lower()) for m in mots)
+        ]
+        if len(trouvees) == 1:
+            return trouvees[0]
+        if len(trouvees) == len(VOITURES) or re.search(r"\b(tous|toutes)\b", champ.lower()):
+            return "toutes"
+        if trouvees:
+            return "non_precise"
     trouvees = [v for v, mots in VOITURES.items() if any(m in n for m in mots)]
     if "toutes_voitures" in n:
         return "toutes"
@@ -38,7 +53,19 @@ def voiture(nom, contenu=""):
             return "toutes"
     return trouvees[0] if trouvees else "non_precise"
 
-def revision(nom):
+def champ_document(contenu, libelle):
+    match = re.search(
+        rf"(?:^|\|)\s*\**{libelle}\s*:\s*\**([^|\r\n]+)",
+        "\n".join(contenu.splitlines()[:30]),
+        re.I | re.M,
+    )
+    return match.group(1).strip(" *\t") if match else None
+
+
+def revision(nom, contenu=""):
+    champ = champ_document(contenu, "r[ée]vision")
+    if champ and re.fullmatch(r"[a-z0-9]+", champ, re.I):
+        return champ.upper()
     m = re.search(r"rev([A-Z0-9]+)|fiche_([AB])\b", nom, re.I)
     return (m.group(1) or m.group(2)).upper() if m else None
 
@@ -48,13 +75,10 @@ def fiabilite(cat):
 def metadonnees(nom, contenu=""):
     cat = categorie(nom)
     return {"fichier": nom, "categorie": cat, "voiture": voiture(nom, contenu),
-            "revision": revision(nom), "fiabilite": fiabilite(cat)}
+            "revision": revision(nom, contenu), "fiabilite": fiabilite(cat)}
 
 if __name__ == "__main__":
-    from pathlib import Path
-    from collections import Counter
-    SRC = next(p for p in [Path("/var/hackaton/sources"), Path("/var/hackathon/sources")] if p.exists())
-    lignes = [metadonnees(p.name) for p in sorted(SRC.iterdir()) if p.is_file()]
+    lignes = [metadonnees(p.name) for p in sorted(SOURCES.iterdir()) if p.is_file()]
     for m in lignes:
         print(f"{m['categorie']:16} {m['voiture']:12} {str(m['revision']):5} {m['fichier']}")
     print("\n", Counter(m["categorie"] for m in lignes))
