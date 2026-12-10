@@ -15,7 +15,8 @@
 <style>
   :root {
     --encre: #111418; --doux: #6b7280; --pale: #9ca3af; --ligne: #e5e7eb; --surface: #f4f5f7;
-    --accent: #e8a400; --ok: #15803d; --moyen: #b45309; --ko: #b91c1c;
+    --accent: #f59e0b; --ok: #15803d; --moyen: #b45309; --ko: #b91c1c;
+    --bleu: #2563eb; --violet: #7c3aed; --degrade: linear-gradient(135deg, #2563eb, #7c3aed);
   }
   * { box-sizing: border-box; }
   html, body { height: 100%; margin: 0; }
@@ -24,20 +25,25 @@
   button, select, textarea { font: inherit; color: inherit; }
 
   /* En-tete */
-  header { display: flex; align-items: center; gap: 12px; padding: 14px 24px; border-bottom: 1px solid var(--ligne); }
+  header { display: flex; align-items: center; gap: 12px; padding: 14px 24px; color: #fff;
+           background: linear-gradient(90deg, #0f172a, #1e293b); position: relative; }
+  header::after { content: ""; position: absolute; left: 0; right: 0; bottom: -3px; height: 3px;
+                  background: linear-gradient(90deg, #f59e0b, #ef4444, #7c3aed, #2563eb); }
   .marque { display: flex; align-items: center; gap: 10px; font-weight: 650; letter-spacing: -.01em; }
-  .marque i { width: 10px; height: 10px; border-radius: 50%; background: var(--accent); }
-  .marque span { color: var(--doux); font-weight: 400; }
+  .marque i { width: 10px; height: 10px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 10px var(--accent); }
+  .marque span { color: #94a3b8; font-weight: 400; }
   .espace { flex: 1; }
-  .fantome { background: none; border: 0; color: var(--doux); padding: 8px 12px; border-radius: 8px; cursor: pointer; font-size: 15px; }
-  .fantome:hover { background: var(--surface); color: var(--encre); }
-  .demo { font-size: 12px; font-weight: 600; color: var(--moyen); background: #fef3c7; padding: 2px 8px; border-radius: 99px; }
+  .fantome { background: none; border: 1px solid rgba(255,255,255,.18); color: #e2e8f0; padding: 8px 14px; border-radius: 8px;
+             cursor: pointer; font-size: 15px; }
+  .fantome:hover { background: rgba(255,255,255,.08); color: #fff; }
+  .demo { font-size: 12px; font-weight: 700; color: #78350f; background: var(--accent); padding: 2px 8px; border-radius: 99px; }
 
   /* Fil */
   #fil { flex: 1; overflow-y: auto; }
   .colonne { max-width: 720px; margin: 0 auto; padding: 28px 20px 24px; }
   .moi { display: flex; justify-content: flex-end; margin: 28px 0 18px; }
-  .moi div { background: var(--surface); padding: 10px 16px; border-radius: 18px; max-width: 80%; }
+  .moi div { background: var(--degrade); color: #fff; padding: 10px 16px; border-radius: 18px 18px 4px 18px; max-width: 80%;
+             box-shadow: 0 4px 14px rgba(79, 70, 229, .25); }
   .ia { margin-bottom: 8px; }
   .ia .entete { display: flex; align-items: center; gap: 10px; font-size: 13px; color: var(--pale); margin-bottom: 6px; }
   .pastille { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; font-size: 13px; }
@@ -45,7 +51,7 @@
   .haute .pastille { color: var(--ok); } .moyenne .pastille { color: var(--moyen); }
   .faible .pastille, .aucune .pastille { color: var(--ko); }
   .texte { white-space: pre-wrap; }
-  sup.cite { font-size: 11px; font-weight: 600; color: var(--doux); background: var(--surface); border-radius: 4px;
+  sup.cite { font-size: 11px; font-weight: 700; color: var(--bleu); background: #dbeafe; border-radius: 4px;
              padding: 0 4px; margin-left: 2px; }
   .encart { border-left: 3px solid; padding: 8px 14px; margin: 4px 0 12px; font-size: 15px; border-radius: 0 8px 8px 0; }
   .encart.ko { border-color: var(--ko); background: #fef2f2; color: #7f1d1d; }
@@ -58,11 +64,11 @@
   @keyframes pulse { 0%,100% { opacity: .25 } 50% { opacity: 1 } }
 
   /* Procedure guidee */
-  .proc { margin-top: 14px; border: 1px solid var(--ligne); border-radius: 14px; overflow: hidden; }
+  .proc { margin-top: 14px; border: 1px solid var(--ligne); border-top: 3px solid #22c55e; border-radius: 14px; overflow: hidden; }
   .proc .haut { display: flex; justify-content: space-between; padding: 12px 16px 8px; font-size: 14px; font-weight: 600; }
   .proc .haut span:last-child { color: var(--doux); font-weight: 400; }
   .proc .jauge { height: 3px; background: var(--ligne); margin: 0 16px 6px; border-radius: 3px; overflow: hidden; }
-  .proc .jauge div { height: 100%; width: 0; background: var(--ok); transition: width .3s; }
+  .proc .jauge div { height: 100%; width: 0; background: linear-gradient(90deg, #22c55e, #15803d); transition: width .3s; }
   .etape { display: flex; gap: 14px; align-items: flex-start; padding: 12px 16px; cursor: pointer; border-top: 1px solid var(--ligne); }
   .etape:hover { background: #fafafa; }
   .etape input { appearance: none; flex: none; width: 28px; height: 28px; margin: 0; border: 2px solid #c7cbd1;
@@ -77,35 +83,61 @@
   /* Sources */
   .sources { margin-top: 12px; display: flex; flex-direction: column; gap: 4px; }
   .source { display: flex; gap: 8px; align-items: baseline; font-size: 13.5px; color: var(--doux); }
-  .source b { font-weight: 600; color: var(--encre); background: var(--surface); padding: 1px 8px; border-radius: 6px;
+  .source b { font-weight: 700; color: var(--bleu); background: #dbeafe; padding: 1px 8px; border-radius: 6px;
               font: 12.5px ui-monospace, Consolas, monospace; }
 
   /* Accueil */
   .accueil { text-align: center; padding-top: 12vh; }
-  .accueil h1 { font-size: 28px; font-weight: 650; letter-spacing: -.02em; margin: 0 0 6px; }
+  .accueil h1 { font-size: 34px; font-weight: 750; letter-spacing: -.02em; margin: 0 0 6px;
+                background: var(--degrade); -webkit-background-clip: text; background-clip: text; color: transparent; }
   .accueil p { color: var(--doux); margin: 0 0 28px; }
   .cartes { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; text-align: left; }
-  .cartes button { background: #fff; border: 1px solid var(--ligne); border-radius: 14px; padding: 14px 16px; cursor: pointer; min-height: 72px; }
-  .cartes button:hover { border-color: #c7cbd1; background: #fafafa; }
-  .cartes b { display: block; font-weight: 600; font-size: 15px; } .cartes span { color: var(--doux); font-size: 14px; }
+  .cartes button { display: flex; align-items: center; gap: 14px; background: #fff; border: 1px solid var(--ligne);
+                   border-radius: 14px; padding: 14px 16px; cursor: pointer; min-height: 76px; transition: all .15s; }
+  .cartes button:hover { border-color: var(--c); box-shadow: 0 6px 18px rgba(15, 23, 42, .08); transform: translateY(-2px); }
+  .ico { flex: none; width: 44px; height: 44px; border-radius: 12px; display: grid; place-content: center;
+         background: color-mix(in srgb, var(--c) 14%, white); color: var(--c); }
+  .cartes div { text-align: left; }
+  .cartes b { display: block; font-weight: 600; font-size: 15px; } .cartes div span { color: var(--doux); font-size: 14px; }
+  .cartes .ico { color: var(--c); }
 
   /* Zone de saisie */
   .saisie { padding: 0 20px 20px; }
   .compositeur { max-width: 720px; margin: 0 auto; border: 1px solid #d1d5db; border-radius: 22px; padding: 10px 10px 10px 18px;
                  box-shadow: 0 2px 12px rgba(0,0,0,.05); background: #fff; }
-  .compositeur:focus-within { border-color: #9ca3af; }
+  .compositeur:focus-within { border-color: var(--violet); box-shadow: 0 0 0 4px rgba(124, 58, 237, .12); }
   .compositeur textarea { width: 100%; border: 0; outline: 0; resize: none; font-size: 18px; min-height: 30px; max-height: 160px; padding: 4px 0; }
   .outils { display: flex; align-items: center; gap: 6px; }
   .outils select { appearance: none; border: 1px solid var(--ligne); background: #fff; border-radius: 99px;
                    padding: 6px 14px; font-size: 14px; color: var(--doux); cursor: pointer; min-height: 38px; }
-  .outils select.actif { border-color: var(--encre); color: var(--encre); font-weight: 600; }
-  .envoyer { margin-left: auto; width: 48px; height: 48px; border-radius: 50%; border: 0; background: var(--encre);
+  .outils select.actif { border-color: var(--bleu); background: #eff6ff; color: var(--bleu); font-weight: 600; }
+  .envoyer { margin-left: auto; width: 48px; height: 48px; border-radius: 50%; border: 0; background: var(--degrade);
              color: #fff; display: grid; place-content: center; cursor: pointer; }
   .envoyer:disabled { background: #d1d5db; cursor: default; }
   .note { text-align: center; font-size: 12px; color: var(--pale); margin-top: 8px; }
 
+  /* Panneau historique */
+  .app { flex: 1; display: flex; min-height: 0; }
+  .zone { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+  aside { width: 270px; border-right: 1px solid var(--ligne); background: #fafbfc; display: flex; flex-direction: column; }
+  aside .titre { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; color: var(--pale);
+                 padding: 16px 18px 8px; }
+  aside .nouvelle { margin: 14px 14px 4px; padding: 10px 14px; border: 0; background: var(--degrade); color: #fff;
+                    border-radius: 10px; cursor: pointer; text-align: left; font-weight: 600; font-size: 15px; }
+  aside .nouvelle:hover { filter: brightness(1.08); }
+  #listeConv { overflow-y: auto; flex: 1; padding: 0 8px 12px; }
+  .conv { display: block; width: 100%; text-align: left; background: none; border: 0; border-radius: 8px; cursor: pointer;
+          padding: 9px 10px; font-size: 14.5px; color: var(--encre); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .conv small { display: block; color: var(--pale); font-size: 12px; }
+  .conv:hover { background: var(--surface); }
+  .conv.active { background: #eef2ff; font-weight: 600; box-shadow: inset 3px 0 0 var(--violet); }
+  .vide { color: var(--pale); font-size: 14px; padding: 6px 10px; }
+  #effacerTout { margin: 0 14px 14px; background: none; border: 0; color: var(--pale); font-size: 13px; cursor: pointer; text-align: left; }
+  #effacerTout:hover { color: var(--ko); }
+
+  @media (max-width: 900px) { aside { display: none; } }
   @media (max-width: 600px) { .cartes { grid-template-columns: 1fr; } }
-  @media print { header .fantome, .saisie { display: none !important; } #fil { overflow: visible; } }
+  @media print { header .fantome, .saisie, aside { display: none !important; } #fil { overflow: visible; } }
 </style>
 </head>
 <body>
@@ -113,10 +145,17 @@
   <div class="marque"><i></i>ECR Assistant <span>Documentation technique</span></div>
   <span id="badgeDemo" class="demo" hidden>Démo</span>
   <div class="espace"></div>
-  <button class="fantome" onclick="nouvelleConversation()">Nouvelle conversation</button>
   <button class="fantome" onclick="window.print()">Exporter en PDF</button>
 </header>
 
+<div class="app">
+<aside>
+  <button class="nouvelle" onclick="nouvelleConversation()">+ Nouvelle conversation</button>
+  <div class="titre">Historique</div>
+  <div id="listeConv"></div>
+  <button id="effacerTout" onclick="effacerHistorique()">Effacer l'historique</button>
+</aside>
+<div class="zone">
 <main id="fil"><div class="colonne" id="colonne"></div></main>
 
 <div class="saisie">
@@ -147,11 +186,20 @@
   </form>
   <div class="note">Réponses issues de la documentation de l'écurie uniquement · vérifiez toujours la source avant d'intervenir</div>
 </div>
+</div>
+</div>
 
 <script>
 const DEMO = new URLSearchParams(location.search).get("demo") === "1";
-const API = "ask";                    // l'assistant est servi par le meme serveur que la page
-const historique = [];                 // derniers echanges, envoyes pour les questions de suivi
+const API = "ask";                     // l'assistant est servi par le meme serveur que la page
+// Historique : les conversations sont gardees dans le navigateur (localStorage) et listees a gauche.
+// Chaque conversation = { id, titre, date, messages: [{ q, d, duree, filtre }] }
+const CLE = "ecr_conversations";
+let conversations = charger();
+let courante = null;                   // conversation affichee
+let numProc = 0;                       // identifiant unique de chaque check-list
+function charger() { try { return JSON.parse(localStorage.getItem(CLE)) || []; } catch { return []; } }
+function sauver() { try { localStorage.setItem(CLE, JSON.stringify(conversations.slice(0, 30))); } catch {} }
 const col = document.getElementById("colonne"), fil = document.getElementById("fil");
 const champ = document.getElementById("question"), btn = document.getElementById("btnEnvoyer");
 document.getElementById("badgeDemo").hidden = !DEMO;
@@ -171,19 +219,52 @@ const echapper = t => String(t ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":
 const enForme = t => echapper(t).replace(/\s?\[(\d+)\]/g, '<sup class="cite">$1</sup>');
 const enBas = () => fil.scrollTop = fil.scrollHeight;
 
+// Petites icones (traits simples) pour les cartes d'accueil
+const svg = d => `<span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+  stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${d}</svg></span>`;
+const ICONES = {
+  cle: svg('<path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18v3h3l6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-.5-.5-2.5z"/>'),
+  goutte: svg('<path d="M12 2.7 6.3 9a7 7 0 1 0 11.4 0z"/>'),
+  puce: svg('<rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/>'),
+  bouclier: svg('<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>')
+};
+
 function accueil() {
   col.innerHTML = `<div class="accueil"><h1>Que cherchez-vous ?</h1>
     <p>Réponses sourcées à partir des 131 documents de l'écurie.</p>
     <div class="cartes">
-      <button onclick="poser('Couple de serrage des écrous de roue de la Mistral ?')"><b>Couple de roue</b><span>Mistral M26</span></button>
-      <button onclick="poser('Procédure de purge des freins de la Mistral')"><b>Purge des freins</b><span>Procédure pas à pas</span></button>
-      <button onclick="poser('Que signifie le code défaut E214 ?')"><b>Code défaut E214</b><span>Diagnostic ECU</span></button>
-      <button onclick="poser('Quels extincteurs doit-on avoir au stand ?')"><b>Extincteurs au stand</b><span>Sécurité</span></button>
+      <button style="--c:#2563eb" onclick="poser('Couple de serrage des écrous de roue de la Mistral ?')">${ICONES.cle}<div><b>Couple de roue</b><span>Mistral M26</span></div></button>
+      <button style="--c:#dc2626" onclick="poser('Procédure de purge des freins de la Mistral')">${ICONES.goutte}<div><b>Purge des freins</b><span>Procédure pas à pas</span></div></button>
+      <button style="--c:#7c3aed" onclick="poser('Que signifie le code défaut E214 ?')">${ICONES.puce}<div><b>Code défaut E214</b><span>Diagnostic ECU</span></div></button>
+      <button style="--c:#d97706" onclick="poser('Quels extincteurs doit-on avoir au stand ?')">${ICONES.bouclier}<div><b>Extincteurs au stand</b><span>Sécurité</span></div></button>
     </div></div>`;
 }
 
 function poser(q) { champ.value = q; envoyer(); }
-function nouvelleConversation() { historique.length = 0; accueil(); }
+function nouvelleConversation() { courante = null; accueil(); listerConversations(); champ.focus(); }
+
+function listerConversations() {
+  const l = document.getElementById("listeConv");
+  if (!conversations.length) { l.innerHTML = `<div class="vide">Aucune conversation pour l'instant.</div>`; return; }
+  l.innerHTML = conversations.map(c => `<button class="conv ${courante && c.id === courante.id ? "active" : ""}"
+      onclick="ouvrir('${c.id}')" title="${echapper(c.titre)}">${echapper(c.titre)}<small>${echapper(c.date)} · ${c.messages.length} question(s)</small></button>`).join("");
+}
+
+function ouvrir(id) {
+  courante = conversations.find(c => c.id === id); if (!courante) return;
+  col.innerHTML = "";
+  for (const msg of courante.messages) {
+    col.insertAdjacentHTML("beforeend", `<div class="moi"><div>${echapper(msg.q)}</div></div>`);
+    const m = document.createElement("div"); col.appendChild(m);
+    afficher(m, msg.d, msg.duree, msg.filtre);
+  }
+  listerConversations(); enBas();
+}
+
+function effacerHistorique() {
+  if (!confirm("Effacer tout l'historique des conversations ?")) return;
+  conversations = []; sauver(); nouvelleConversation();
+}
 
 // Etapes : champ "etapes" de l'assistant, sinon lignes numerotees "1. ..." de la reponse
 function extraireEtapes(d) {
@@ -208,7 +289,8 @@ async function envoyer() {
   try {
     if (DEMO) d = await reponseDemo(q);
     else {
-      const p = new URLSearchParams({ q, voiture, categorie, historique: JSON.stringify(historique.slice(-3)) });
+      const precedents = (courante ? courante.messages : []).slice(-3).map(x => ({ question: x.q, reponse: x.d.reponse }));
+      const p = new URLSearchParams({ q, voiture, categorie, historique: JSON.stringify(precedents) });
       const ctrl = new AbortController(); const minuteur = setTimeout(() => ctrl.abort(), 30000);
       const r = await fetch(`${API}?${p}`, { signal: ctrl.signal });
       clearTimeout(minuteur);
@@ -221,8 +303,16 @@ async function envoyer() {
                    Réessayez dans un instant.</div>`;
     enBas(); return;
   }
-  historique.push({ question: q, reponse: d.reponse });
-  afficher(m, d, ((performance.now() - t0) / 1000).toFixed(1), filtre);
+  const duree = ((performance.now() - t0) / 1000).toFixed(1);
+  if (!courante) {                     // 1re question : on cree la conversation (titre = la question)
+    courante = { id: String(Date.now()), titre: q.slice(0, 60),
+                 date: new Date().toLocaleString("fr-FR", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" }),
+                 messages: [] };
+    conversations.unshift(courante);
+  }
+  courante.messages.push({ q, d, duree, filtre });
+  sauver(); listerConversations();
+  afficher(m, d, duree, filtre);
 }
 
 function afficher(m, d, duree, filtre) {
@@ -252,7 +342,7 @@ function afficher(m, d, duree, filtre) {
   for (const p of d.passages || []) h += `<div class="brut">${echapper(p)}</div>`;
 
   if (etapes.length) {
-    const id = "p" + Date.now();
+    const id = "p" + (++numProc);
     h += `<div class="proc" id="${id}"><div class="haut"><span>Procédure guidée</span><span class="compteur">0 sur ${etapes.length}</span></div>
           <div class="jauge"><div></div></div>
           ${etapes.map((e, i) => `<label class="etape"><input type="checkbox" onchange="cocher('${id}')">
@@ -295,6 +385,7 @@ async function reponseDemo(q) {
 }
 
 accueil();
+listerConversations();
 </script>
 </body>
 </html>
