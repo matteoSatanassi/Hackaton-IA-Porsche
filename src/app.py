@@ -11,11 +11,12 @@ import json
 import re
 from pathlib import Path
 
+import httpx
 from fastapi import FastAPI
 from fastapi.responses import FileResponse
 from pydantic import BaseModel
 
-from assistant import repondre
+from assistant import RAG_URL, repondre
 
 app = FastAPI(title="Assistant RAG ECR")
 PAGE = Path(__file__).resolve().parents[1] / "static" / "index.html"
@@ -43,6 +44,37 @@ def est_une_suite(q):
     return t.startswith(DEBUTS_SUITE) or any(v in t for v in NOMS_VOITURES)
 
 
+# Messages de politesse : réponse fixe, sans recherche ni LLM (aucune information technique donnée).
+# Seul un message ENTIÈREMENT social est concerné : « bonjour, quel liquide de frein ? » part au RAG.
+PRESENTATION = ("Bonjour ! Je suis l'assistant technique de l'écurie ECR. Posez-moi une question sur la "
+                "documentation : procédures, réglages, sécurité, télémétrie, codes défaut... Vous pouvez "
+                "filtrer par voiture (Mistral, Sirocco, Libeccio) et par catégorie. Chaque réponse cite ses sources.")
+MESSAGES_SOCIAUX = {
+    PRESENTATION: ("salut", "bonjour", "bonsoir", "hello", "coucou", "hey", "yo", "aide", "help",
+                   "qui es tu", "tu es qui", "tu fais quoi", "que sais tu faire", "comment ca marche"),
+    "Avec plaisir ! Une autre question technique ?": ("merci", "merci beaucoup", "merci bien", "super merci", "top merci"),
+    "Très bien. Une autre question ?": ("ok", "okay", "d accord", "dac", "parfait", "super", "top", "ca marche"),
+    "Je vais bien, merci ! Quelle est votre question technique ?": ("ca va", "comment ca va", "ca va bien"),
+    "Bonne séance, à bientôt !": ("au revoir", "bye", "a plus", "a bientot", "bonne journee", "bonne soiree"),
+}
+
+
+def normaliser(q):
+    t = q.lower().strip()
+    for a, b in (("ç", "c"), ("à", "a"), ("â", "a"), ("é", "e"), ("è", "e"), ("ê", "e"), ("ô", "o"), ("'", " "), ("-", " ")):
+        t = t.replace(a, b)
+    return re.sub(r"[^a-z ]", "", re.sub(r"\s+", " ", t)).strip()
+
+
+def reponse_sociale(q):
+    """Renvoie la réponse fixe si le message est uniquement une formule de politesse, sinon None."""
+    t = normaliser(q)
+    for reponse, formules in MESSAGES_SOCIAUX.items():
+        if t in formules:
+            return reponse
+    return None
+
+
 class QuestionRequest(BaseModel):
     question: str
     voiture: str | None = None
@@ -57,12 +89,21 @@ def page():
 
 @app.get("/health")
 def health():
-    return {"status": "ok"}
+    """État de l'assistant ET du service RAG (exigé au N4 : l'application signale l'indisponibilité du RAG)."""
+    try:
+        rag = httpx.get(f"{RAG_URL}/health", timeout=3).json().get("status", "?")
+    except Exception:
+        rag = "indisponible"
+    return {"status": "ok", "rag": rag}
 
 
 @app.post("/ask")
 def ask(req: QuestionRequest):
     """Format N2 complet."""
+    sociale = reponse_sociale(req.question)
+    if sociale:
+        return {"statut": "conversation", "reponse": sociale, "citations": [], "passages": [],
+                "confiance": None, "llm": None}
     return repondre(req.question, req.voiture, req.categorie)
 
 
@@ -121,11 +162,19 @@ def format_interface(rep):
 def ask_interface(q: str, voiture: str = "", categorie: str = "", historique: str = "[]"):
     """Format attendu par l'interface. Une question de suivi courte (« et pour la Sirocco ? »)
     est complétée par la question précédente."""
+    sociale = reponse_sociale(q)
+    if sociale:
+        # Pas de recherche : on répond poliment. "haute" + mode "conversation" : l'interface n'affiche
+        # ni alerte « réponse peu sûre » ni « non trouvé ».
+        return {"reponse": sociale, "confiance": "haute", "mode": "conversation", "statut": "conversation",
+                "sources": [], "passages": [], "llm": "", "score": None}
     question = q
     try:
         precedents = json.loads(historique)
     except ValueError:
         precedents = []
+    # On ignore les messages de politesse de l'historique (« salut », « merci ») pour trouver la vraie question
+    precedents = [p for p in precedents if not reponse_sociale(p.get("question", ""))]
     if precedents and len(q.split()) < 6 and est_une_suite(q):
         precedente = precedents[-1].get("question", "")
         # Si la suite change de voiture, on retire l'ancienne voiture de la question précédente
