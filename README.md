@@ -54,5 +54,16 @@ python3 src/index.py        # recalcule data/vectors.npy
 pytest tests/ -v -s         # comparer avec main : recall@5, top1, top3
 ```
 
+### Réglages à comparer (sans modifier le code)
+
+```bash
+TAILLE_CHUNK=1000 python3 src/extract.py && python3 src/index.py   # taille max d'un chunk (défaut 1000)
+BONUS_PROCEDURE=1 pytest tests/test_n1.py -s                       # réactive l'ancien bonus x1,15
+```
+Premier essai (chunks de 1000, sans bonus) : recall@5 16/20, top1 13/20, top3 16/20 (main : 17/20).
+Ratés : Q03 et Q19 (questions que l'ancien bonus favorisait : « roue », « couverture »), Q07 et Q18
+(petits chunks « titre + en-tête » sans contenu → corrigé : un morceau de moins de 300 caractères est
+rattaché au contenu qui suit).
+
 ⚠️ Les seuils (`SEUIL = 0.25`, score max `0.30`) ont été réglés sur les anciens chunks.
 Avec des chunks plus petits, vérifier que les cas limites passent toujours.

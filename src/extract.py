@@ -1,4 +1,4 @@
-import json, re, base64
+import json, os, re, base64
 from pathlib import Path
 import fitz
 from bs4 import BeautifulSoup
@@ -57,7 +57,11 @@ def texte_de(p):
     c.write_text(t, encoding="utf-8")
     return t
 
-def decouper(texte, taille=1000):
+# Taille max d'un chunk : reglable sans toucher au code (TAILLE_CHUNK=1800 python3 src/extract.py)
+TAILLE = int(os.environ.get("TAILLE_CHUNK", 1000))
+
+
+def decouper(texte, taille=TAILLE):
     """NOUVEAU : decoupage par SECTION (titre markdown) puis par paragraphes, max ~1000 caracteres.
     Une section = une unite de sens (une procedure, un tableau) : on ne la melange pas avec la
     suivante. La section par defaut est la 1re ligne du document (son titre), utile pour les PDF."""
@@ -77,17 +81,23 @@ def decouper(texte, taille=1000):
     if courant:
         sections.append((section, courant))
 
-    chunks = []
+    chunks, report = [], ""
     for section, blocs in sections:
-        cur = ""
+        cur, report = report, ""          # un petit reste de la section precedente est rattache ici
         for b in blocs:
             while len(b) > taille:                      # paragraphe geant : on le coupe
                 chunks.append((section, (cur + "\n\n" + b[:taille]).strip())); cur = ""; b = b[taille:]
-            if cur and len(cur) + len(b) > taille:
+            # on ne coupe pas si le morceau en cours est encore petit (ex. titre + en-tete seuls) :
+            # il reste attache au contenu qui suit, sinon on obtient un chunk "en-tete" sans contenu
+            if cur and len(cur) + len(b) > taille and len(cur) > 300:
                 chunks.append((section, cur.strip())); cur = ""
             cur += "\n\n" + b
-        if len(cur.strip()) > 40:                       # on ignore un titre seul
+        if len(cur.strip()) < 300 and section is not sections[-1][0]:
+            report = cur                                # trop petit : rattache a la section suivante
+        elif len(cur.strip()) > 40:                     # on ignore un titre seul
             chunks.append((section, cur.strip()))
+    if len(report.strip()) > 40:
+        chunks.append((sections[-1][0], report.strip()))
     return chunks
 
 stats = []

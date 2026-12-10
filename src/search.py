@@ -1,4 +1,4 @@
-import json, re, numpy as np
+import json, os, re, numpy as np
 from sentence_transformers import SentenceTransformer
 
 EMB = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
@@ -8,6 +8,10 @@ SEUIL = 0.25
 POIDS_FIABILITE = {"haute": 1.10, "normale": 1.0, "faible": 0.6, "hors_sujet": 0.5}
 POIDS_OBSOLETE = 0.8      # une revision remplacee par une plus recente compte moins
 MAX_PAR_FICHIER = 2       # pas plus de 2 morceaux du meme fichier dans les resultats
+# Ancien bonus de l'equipe (x1,15 sur les procedures si la question contient certains mots).
+# Desactive par defaut car regle sur les questions de test ; BONUS_PROCEDURE=1 pour le reactiver
+# et comparer les scores.
+BONUS_PROCEDURE = os.environ.get("BONUS_PROCEDURE", "0") == "1"
 
 chunks = [json.loads(l) for l in open("data/chunks.jsonl", encoding="utf-8")]
 V = np.load("data/vectors.npy")
@@ -51,6 +55,8 @@ def search(q, k=5, categorie=None, voiture=None):
     poids = np.array([POIDS_FIABILITE.get(c["fiabilite"], 1.0) *
                       (POIDS_OBSOLETE if c["fichier"] in REMPLACE_PAR else 1.0) for c in chunks])
     score = score * poids
+    if BONUS_PROCEDURE and any(m in q.lower() for m in ["couple", "serrage", "roue", "pneu", "couverture", "montage"]):
+        score = score * np.array([1.15 if c["categorie"] == "procedure" else 1.0 for c in chunks])
 
     # Garde-fou : refus si aucun chunk n'a un score suffisant
     score_max = float(np.max(score))
