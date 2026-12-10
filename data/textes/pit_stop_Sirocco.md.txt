@@ -1,0 +1,14 @@
+# Arrêt au stand — Sirocco S25
+
+**Réf. :** PIT-S25-01  
+**Révision :** B  
+**Date :** 19/03/2026  
+**Véhicule :** Sirocco S25  
+
+Temps cible de l'arrêt complet (4 roues + ravitaillement de 30 L) : 34 secondes. Roues à écrou central : 4 pistolets à écrou central, 480 N·m.
+
+1. Arrêt sur le repère, moteur au ralenti.
+2. Roues : dépose de l'écrou central, pose de la roue neuve, serrage à 480 N·m.
+3. Ravitaillement en parallèle, 12 L/s maximum.
+4. Contrôle visuel des écrous centraux (clips de sécurité).
+5. Feu vert du chef de stand.

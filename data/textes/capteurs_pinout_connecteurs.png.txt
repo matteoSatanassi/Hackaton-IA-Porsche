@@ -1,0 +1,17 @@
+Voici la transcription fidèle du texte de l'image :
+
+**Brochage du connecteur C14 — capteurs moteur (Mistral)**
+
+| Broche | Signal | Couleur fil | Capteur |
+| :--- | :--- | :--- | :--- |
+| 1 | +5 V | rouge | MAP |
+| 2 | Masse | noir | MAP |
+| 3 | Signal MAP | vert | MAP |
+| 4 | Signal IAT | jaune | Temp. air admission |
+| 5 | Masse capteurs | noir/blanc | IAT |
+| 6 | Sonde lambda B1 | bleu | Lambda banc 1 |
+
+Vue côté faisceau. Le code E101 (MAP hors plage) se contrôle d'abord sur les broches 1 à 3. Connecteur C14 : 6 voies, étanche.
+
+**Description :**
+L'image ne contient pas de schéma ou de courbe, mais uniquement un tableau de brochage détaillant les connexions électriques du connecteur C14 pour les capteurs d'un moteur Mistral.

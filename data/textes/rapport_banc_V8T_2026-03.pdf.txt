@@ -1,0 +1,28 @@
+Rapport de banc d'essai moteur V8T — mars 2026
+Réf. : RB-2026-03  |  Date : 20/03/2026  |  Véhicule : Mistral M26
+Essais réalisés sur le banc dynamométrique de La Garde le 17/03/2026, moteur n° V8T-014, huile ECR Racing 10W-60, 11,5 L.
+Régime (tr/min)
+Couple (N·m)
+Puissance (kW)
+3 000
+590
+185
+4 000
+655
+274
+5 200
+700
+381
+6 000
+640
+402
+6 900
+567
+410
+7 500
+520
+408
+La puissance maximale mesurée est de 410 kW à 6 900 tr/min, conforme à la valeur de bridage BoP 2026. Le couple maximal de 700
+N·m est atteint à 5 200 tr/min.
+Observation : à 7 500 tr/min, la pression d'huile reste supérieure à 3,5 bar. Aucune fuite détectée. Température d'huile maximale
+pendant l'essai : 112 °C.

@@ -1,0 +1,18 @@
+**Profil de température de la bande de roulement — Mistral AV gauche, après 8 tours**
+
+**Légende :**
+*   Température (°C)
+
+**Axe Y :**
+*   Température (°C)
+*   Valeurs : 88, 90, 92, 94, 96, 98, 100, 102, 104
+
+**Axe X :**
+*   Zone (1 = intérieur, 2 = centre, 3 = extérieur)
+*   Valeurs : 1, 2, 3
+
+**Légende du graphique :**
+Fig. 4 — L'intérieur est plus chaud de 16 °C que l'extérieur : le carrossage est trop important. Écart cible intérieur/extérieur : 8 °C maximum. Réduire le carrossage de 0,2°
+
+**Description du graphique :**
+Le graphique montre une courbe linéaire décroissante de la température en fonction de la zone de la bande de roulement (de l'intérieur vers l'extérieur). La température est la plus élevée à l'intérieur (104 °C), diminue au centre (96 °C) et atteint sa valeur la plus basse à l'extérieur (88 °C).

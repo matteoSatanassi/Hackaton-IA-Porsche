@@ -1,0 +1,26 @@
+Contrôle du jeu aux soupapes
+Réf. : PRO-VLV-003  |  Révision : B  |  Date : 22/10/2025  |  Véhicule : Toutes
+Valeurs à froid (huile < 40 °C)
+Voiture
+Admission
+Échappement
+Périodicité
+Mistral M26
+0,20 mm
+0,30 mm
+5 000 km
+Sirocco S25
+0,18 mm
+0,28 mm
+3 500 km
+Libeccio L24
+0,15 mm
+0,25 mm
+2 500 km
+Méthode
+1. Déposer les cache-culbuteurs.
+2. Placer le cylindre 1 au point mort haut compression.
+3. Mesurer chaque soupape à la cale d'épaisseur.
+4. Consigner les écarts dans le carnet moteur.
+5. Tout écart supérieur à 0,05 mm par rapport à la valeur nominale impose un réglage.
+Le réglage se fait par pastilles calibrées. Ne jamais forcer une cale d'épaisseur entre came et poussoir.

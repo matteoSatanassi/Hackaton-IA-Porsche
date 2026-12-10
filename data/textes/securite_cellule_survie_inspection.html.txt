@@ -1,0 +1,27 @@
+Inspection de la cellule de survie après impact
+
+## Inspection de la cellule de survie après impact
+
+Réf.
+
+ : SEC-CELL-01  |  
+
+Révision
+
+ : A  |  
+
+Date
+
+ : 09/01/2026  |  
+
+Véhicule
+
+ : Toutes
+
+Tout impact supérieur à 15 g enregistré par la centrale inertielle déclenche une inspection.
+
+Contrôle visuel et mesure au gabarit des points d'ancrage.
+
+Contrôle au ressuage des soudures de l'arceau.
+
+Rapport signé par l'ingénieur châssis avant tout nouveau roulage.

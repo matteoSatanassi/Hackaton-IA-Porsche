@@ -1,0 +1,35 @@
+Fiche atelier — vidange du V8T de la Mistral
+
+## Fiche atelier — vidange du V8T de la Mistral
+
+Réf.
+
+ : FA-017  |  
+
+Date
+
+ : 14/02/2026  |  
+
+Véhicule
+
+ : Mistral M26
+
+Rappel : le moteur doit être à 70–80 °C d'huile avant la vidange.
+
+Déposer le carénage inférieur et placer un bac de 20 L.
+
+Ouvrir le bouchon du réservoir (clé de 17), attendre 10 minutes.
+
+Changer le filtre ECR-OF-V8-01 (joint huilé), couple 25 N·m.
+
+Remonter le bouchon + rondelle neuve, couple 25 N·m.
+
+Verser 11,5 L d'ECR Racing 10W-60.
+
+Tourner 30 s, attendre 2 min, vérifier le niveau au repère MAX.
+
+Garder 100 mL pour le labo.
+
+Note —
+
+ Même procédure que PRO-M26-OIL-01, version d'atelier abrégée imprimée pour le stand.

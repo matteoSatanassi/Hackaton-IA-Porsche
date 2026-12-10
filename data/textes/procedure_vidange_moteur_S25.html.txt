@@ -1,0 +1,45 @@
+Vidange moteur — Sirocco S25
+
+## Vidange moteur — Sirocco S25
+
+Réf.
+
+ : PRO-S25-OIL-01  |  
+
+Révision
+
+ : B  |  
+
+Date
+
+ : 08/01/2026  |  
+
+Véhicule
+
+ : Sirocco S25
+
+## Données
+
+Huile : ECR Racing 0W-40
+
+Capacité : 9,0 L filtre compris
+
+Filtre : ECR-OF-V6-02
+
+Couple du bouchon : 22 N·m
+
+Couple du filtre : 20 N·m
+
+## Étapes
+
+Moteur chaud (75–85 °C d'huile), voiture sur vérins de stand.
+
+Vidanger le réservoir et le carter (deux bouchons).
+
+Remplacer le filtre et les deux rondelles.
+
+Remplir avec 9,0 L.
+
+Faire tourner 20 secondes puis contrôler le niveau à la jauge.
+
+Intervalle de vidange : tous les 1 000 km ou après chaque meeting d'endurance.

@@ -1,0 +1,29 @@
+Arrêt au stand — Libeccio L24
+
+## Arrêt au stand — Libeccio L24
+
+Réf.
+
+ : PIT-L24-01  |  
+
+Révision
+
+ : A  |  
+
+Date
+
+ : 04/03/2026  |  
+
+Véhicule
+
+ : Libeccio L24
+
+La Libeccio ne se ravitaille pas en course. Seul le changement de pneus est autorisé. Temps cible du changement de 4 roues : 3,2 secondes.
+
+La voiture s'arrête sur les repères.
+
+Lever avec les vérins pneumatiques avant et arrière.
+
+Roues à écrou central : 350 N·m (pistolets).
+
+Le chef de stand lève le feu quand les 4 roues sont serrées.

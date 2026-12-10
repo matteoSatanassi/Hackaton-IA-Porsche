@@ -1,0 +1,18 @@
+# Passage en pneus pluie — critères de décision
+
+**Réf. :** PRO-TYR-RAIN  
+**Révision :** B  
+**Date :** 11/02/2026  
+**Véhicule :** Toutes  
+
+- Piste mouillée sur plus de 50 % du tracé ou flaques sur la trajectoire : pneus pluie.
+- Piste humide mais sans eau stagnante : rester en slick M si le pilote le confirme.
+- Pluie : reculer la répartition de freinage de 2 points (voir fiche brake bias).
+
+| Voiture | Pression à chaud pluie AV | AR |
+|---|---|---|
+| Mistral M26 | 1,65 bar | 1,60 bar |
+| Sirocco S25 | 1,55 bar | 1,50 bar |
+| Libeccio L24 | 1,25 bar | 1,20 bar |
+
+Prévoir un train de pneus pluie prêt, monté et gonflé, 60 minutes avant le départ de toute séance si la météo annonce plus de 40 % de probabilité de pluie.

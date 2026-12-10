@@ -1,0 +1,18 @@
+# Démarrage à froid et préchauffage moteur
+
+**Réf. :** PRO-ENG-COLD  
+**Révision :** A  
+**Date :** 18/11/2025  
+**Véhicule :** Toutes  
+
+Un moteur ne doit jamais être poussé au-delà de 4 000 tr/min tant que l'huile n'a pas atteint 60 °C.
+
+| Voiture | Préchauffage eau/huile au stand | Huile minimum avant charge | Régime maximum à froid |
+|---|---|---|---|
+| Mistral M26 | Chauffe-eau externe 60 °C pendant 20 min | 60 °C | 4 000 tr/min |
+| Sirocco S25 | Chauffe-eau externe 65 °C pendant 25 min | 65 °C | 4 500 tr/min |
+| Libeccio L24 | Chauffe-eau externe 55 °C pendant 15 min | 55 °C | 5 000 tr/min |
+
+1. Brancher le chauffe-eau et attendre le temps indiqué.
+2. Contrôler que la pression d'huile est établie dans les 3 secondes après démarrage.
+3. Laisser au ralenti 1 minute avant la sortie des stands.

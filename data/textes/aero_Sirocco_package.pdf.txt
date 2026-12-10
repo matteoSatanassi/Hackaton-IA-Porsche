@@ -1,0 +1,27 @@
+Package aérodynamique — Sirocco S25
+Réf. : AERO-S25-01  |  Révision : B  |  Date : 17/02/2026  |  Véhicule : Sirocco S25
+Élément
+Valeur
+Appui total à 200 km/h
+620 kgf
+Aile arrière (plage)
+6° à 16°
+Gurney
+10 mm
+Hauteur de garde au sol avant (splitter)
+35 mm
+Diffuseur
+Double étage, fixe
+Packages
+Package
+Utilisation
+Aile arrière
+Haute charge
+Rade, Calanques
+11° à 14°
+Faible traînée
+Mont-Faron
+7°
+Intermédiaire
+Sainte-Baume
+12°

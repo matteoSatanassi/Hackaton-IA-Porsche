@@ -1,0 +1,33 @@
+# Diagnostic d'une surchauffe moteur en piste ou au stand
+
+**Réf. :** DIAG-ENG-005  
+**Révision :** A  
+**Date :** 07/03/2026  
+**Véhicule :** Toutes  
+
+
+## Seuils par voiture
+
+| Voiture | Eau : alerte | Eau : arrêt immédiat | Huile : alerte | Huile : arrêt immédiat |
+|---|---|---|---|---|
+| Mistral M26 | 108 °C | 115 °C | 130 °C | 145 °C |
+| Sirocco S25 | 105 °C | 112 °C | 135 °C | 150 °C |
+| Libeccio L24 | 100 °C | 108 °C | 125 °C | 135 °C |
+
+
+## Causes fréquentes
+
+- Conduits de refroidissement obstrués (débris de pneus, papier)
+- Niveau d'eau bas ou poche d'air dans le circuit
+- Thermostat bloqué fermé
+- Ventilateur de radiateur HS (au stand)
+
+
+## Conduite à tenir
+
+1. Rentrer au stand en dégageant la piste, sans couper le moteur brutalement si la température d'eau est inférieure à l'arrêt.
+2. Au stand, laisser tourner 2 minutes au ralenti avec ventilateur.
+3. Ne jamais ouvrir le bouchon du vase d'expansion avant que l'eau soit sous 60 °C.
+4. Contrôler le niveau, les conduits et le thermostat.
+
+> ⚠️ **ATTENTION** — Risque de brûlure grave : le circuit de refroidissement est sous 1,4 bar de pression et l'eau dépasse 100 °C. Ne jamais ouvrir le bouchon à chaud.

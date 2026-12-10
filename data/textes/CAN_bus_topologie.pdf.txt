@@ -1,0 +1,16 @@
+Topologie du bus CAN — Mistral M26
+Réf. : NET-M26-01  |  Révision : A  |  Date : 13/01/2026  |  Véhicule : Mistral M26
+Le réseau comporte deux bus CAN à 1 Mbit/s. Le bus 1 relie l'ECU moteur, la boîte et le tableau de bord. Le bus 2 relie le logger, les
+capteurs de roues et la centrale inertielle.
+Bus
+Équipements
+Débit
+CAN 1
+ECU moteur ECR-M5, ECU boîte, tableau de bord
+1 Mbit/s
+CAN 2
+Logger, capteurs de roues, centrale inertielle, télémétrie radio
+1 Mbit/s
+Résistances de terminaison de 120 Ω à chaque extrémité. Valeur mesurée entre CAN-H et CAN-L, voiture éteinte : 60 Ω.
+ATTENTION — Le code E420 (perte de communication CAN ECU–boîte) apparaît le plus souvent après une réparation
+de faisceau.

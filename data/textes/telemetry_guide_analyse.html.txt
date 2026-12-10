@@ -1,0 +1,45 @@
+Guide d'analyse de la télémétrie
+
+ÉCURIE CALANQUES RACING — Documentation technique
+
+## Guide d'analyse de la télémétrie
+
+Réf.
+
+ : GD-TEL-01  |  
+
+Révision
+
+ : A  |  
+
+Date
+
+ : 10/12/2025  |  
+
+Véhicule
+
+ : Toutes
+
+## Freinage
+
+Une pression de frein avant qui chute alors que le pilote maintient la pédale indique du fade (voir températures de disques).
+
+Un écart de température entre disques avant gauche et droit supérieur à 80 °C indique un problème de refroidissement ou de répartition.
+
+## Traction
+
+Un patinage (vitesse de roue arrière > vitesse avant de plus de 5 %) en sortie de virage indique trop de gaz trop tôt ou une rampe de différentiel trop fermée.
+
+## Pneus
+
+Écart de température intérieur/extérieur supérieur à 8 °C : ajuster le carrossage.
+
+Pression qui monte de plus de 0,40 bar entre le départ à froid et la pression à chaud : départ à froid trop haut.
+
+## Moteur
+
+Température d'huile qui monte de plus de 10 °C d'un tour à l'autre : contrôler le radiateur d'huile.
+
+Baisse de pression d'huile en virage rapide : contrôle du niveau et du dégazage.
+
+Document interne ECR — diffusion restreinte — fictif (hackathon)

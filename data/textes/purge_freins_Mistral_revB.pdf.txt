@@ -1,0 +1,16 @@
+Procédure de purge des freins — Mistral M26 — rév. B
+Réf. : PRO-M26-BRK-02  |  Révision : B  |  Date : 14/03/2025  |  Véhicule : Mistral M26
+Paramètre
+Valeur
+Liquide
+DOT 4
+Périodicité
+toutes les 8 heures de roulage
+Couple de la vis de purge
+10 N·m
+Pression de purge
+1,5 bar
+1. Remplir le réservoir de liquide DOT 4.
+2. Purger dans l'ordre : avant droit, avant gauche, arrière droit, arrière gauche.
+3. Purger au moins 200 mL par étrier.
+4. Serrer les vis de purge à 10 N·m.

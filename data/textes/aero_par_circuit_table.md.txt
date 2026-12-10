@@ -1,0 +1,15 @@
+# Réglages aérodynamiques par circuit
+
+**Réf. :** TAB-AERO-2026  
+**Révision :** A  
+**Date :** 05/03/2026  
+**Véhicule :** Toutes  
+
+| Circuit | Mistral M26 : aile arrière | Sirocco S25 : aile arrière | Libeccio L24 : aileron AV / AR |
+|---|---|---|---|
+| Calanques | cran 4 (9,5°) | 11° | 20° / 34° |
+| Mont-Faron | cran 2 (7,0°) | 7° | 14° / 26° |
+| Rade | cran 6 (12,5°) | 14° | 24° / 38° |
+| Sainte-Baume | cran 5 (11,0°) | 12° | 20° / 32° |
+
+Valeurs de départ pour les essais libres. Ajuster ensuite selon le retour pilote et la vitesse de pointe visée.

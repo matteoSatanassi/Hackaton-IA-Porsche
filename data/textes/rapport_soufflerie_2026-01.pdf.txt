@@ -1,0 +1,21 @@
+Rapport de soufflerie — Mistral M26 (janvier 2026)
+Réf. : RS-2026-01  |  Date : 19/01/2026  |  Véhicule : Mistral M26
+Essais à échelle 50 % en soufflerie, vitesse équivalente 200 km/h, du 14 au 16/01/2026.
+Cran d'aile
+Appui (kgf)
+Traînée (kgf)
+Équilibre aéro avant
+2
+310
+210
+41 %
+4
+360
+235
+43 %
+6
+405
+262
+45 %
+Conclusion : le cran 4 offre le meilleur compromis appui/traînée. Passer du cran 4 au cran 6 coûte environ 27 kgf de traînée à 200
+km/h.

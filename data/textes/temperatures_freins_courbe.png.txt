@@ -1,0 +1,16 @@
+**Température du disque avant — Mistral, Mont-Faron, tours 1 à 8**
+
+**Légende :**
+*   Disque AV gauche (°C)
+*   Disque AV droit (°C)
+
+**Axe des ordonnées (Y) :** Température (°C)
+**Axe des abscisses (X) :** Tour
+
+**Ligne d'alerte :** Alerte 720 °C
+
+**Légende du graphique :**
+Fig. 5 — Relevé télémétrie de l'essai du 13/05/2026. Le disque avant gauche dépasse le seuil d'alerte de 720 °C à partir du tour 6 (conduit obstrué).
+
+**Description du graphique :**
+Le graphique illustre l'évolution de la température des disques avant gauche et droit au cours de 8 tours d'essai. Les deux températures augmentent globalement au fil des tours. La température du disque avant gauche est toujours supérieure à celle du disque avant droit. À partir du tour 6, la courbe du disque avant gauche franchit et dépasse la ligne d'alerte fixée à 720 °C, atteignant un pic au tour 7 avant de redescendre légèrement au tour 8. La température du disque droit reste en dessous du seuil d'alerte tout au long de l'essai.

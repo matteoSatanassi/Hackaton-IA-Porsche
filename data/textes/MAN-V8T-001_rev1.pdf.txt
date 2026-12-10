@@ -1,0 +1,35 @@
+Manuel moteur ECR-V8T — révision 1
+Réf. : MAN-V8T-001  |  Révision : 1  |  Date : 05/06/2025  |  Véhicule : Mistral M26
+1. Introduction
+Ce manuel décrit l'entretien courant du moteur ECR-V8T de la Mistral M26. Il est destiné aux mécaniciens moteur de l'écurie. Toute
+intervention doit être consignée dans le carnet moteur.
+2. Lubrification
+Le moteur est équipé d'un carter sec. La capacité totale en huile ECR Racing 10W-60, filtre compris, est de 12,0 L. La température
+d'huile nominale est comprise entre 100 et 115 °C.
+La vidange s'effectue moteur chaud (70 à 80 °C d'huile). Le bouchon de vidange est serré à 25 N·m.
+3. Refroidissement
+Température d'eau nominale 85–98 °C. L'alerte est déclenchée à 108 °C et l'arrêt est impératif à 115 °C.
+4. Périodicité
+Opération
+Périodicité
+Révision partielle
+3 000 km
+Refonte complète
+9 000 km
+Remplacement des bougies
+3 000 km
+Contrôle jeu aux soupapes
+5 000 km
+5. Couples de serrage
+Élément
+Couple
+Bouchon de vidange réservoir
+25 N·m
+Bougies
+22 N·m
+Filtre à huile
+25 N·m
+Carter d'huile (vis M8)
+22 N·m
+Collecteur d'échappement
+30 N·m

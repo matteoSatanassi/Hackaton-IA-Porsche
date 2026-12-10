@@ -1,0 +1,59 @@
+Rapport de dégradation des pneus — Mistral, Mont-Faron, relais de 30
+tours
+Réf. : RP-TYR-2026-05  |  Date : 13/05/2026  |  Véhicule : Mistral M26
+Essai de longue durée du 12/05/2026, composé M, Mistral M26, circuit du Mont-Faron (5,83 km). Pression de départ 1,85 / 1,80 bar à
+chaud.
+Tour
+Temps au tour
+Température AV gauche
+1
+2:10,7
+86 °C
+4
+2:07,3
+88 °C
+7
+2:07,4
+89 °C
+10
+2:07,6
+90 °C
+13
+2:07,3
+92 °C
+16
+2:07,8
+94 °C
+19
+2:07,3
+95 °C
+22
+2:07,5
+96 °C
+23
+2:08,2
+97 °C
+24
+2:08,1
+98 °C
+25
+2:08,5
+98 °C
+26
+2:09,4
+98 °C
+27
+2:09,6
+99 °C
+28
+2:09,7
+100 °C
+29
+2:10,6
+100 °C
+30
+2:11,0
+100 °C
+Constat : les temps sont stables jusqu'au tour 22. À partir du tour 23, la perte est d'environ 0,4 s par tour. La longueur de relais
+recommandée en course est de 26 tours.
+La température de bande de roulement dépasse 100 °C au-delà du tour 28 : risque de blistering.

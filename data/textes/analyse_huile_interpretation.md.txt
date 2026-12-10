@@ -1,0 +1,16 @@
+# Interprétation des analyses d'huile
+
+**Réf. :** FLU-LAB-01  
+**Révision :** A  
+**Date :** 13/02/2026  
+**Véhicule :** Toutes  
+
+| Élément | Moteur : alerte | Boîte : alerte | Cause probable |
+|---|---|---|---|
+| Fer (Fe) | 35 ppm | 40 ppm | Usure de paliers, engrenages |
+| Cuivre (Cu) | 20 ppm | 25 ppm | Usure de bagues |
+| Silicium (Si) | 15 ppm | — | Poussière, filtre à air |
+| Dilution carburant | 3 % | — | Injecteur ou segment |
+| Variation de viscosité | ±10 % | ±10 % | Contamination |
+
+Prélèvement de 100 mL à chaque vidange ; résultat sous 48 heures.

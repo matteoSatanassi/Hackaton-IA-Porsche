@@ -1,0 +1,15 @@
+# Compte rendu — réunion technique du 12/06
+
+**Réf. :** CR-0612  
+**Date :** 12/06/2026  
+**Véhicule :** Toutes  
+
+Présents : chef d'écurie, ingénieurs moteur, châssis, télémétrie, chef mécanicien.
+
+- Moteur : rappel que la capacité d'huile V8T est bien 11,5 L (TSB-014). Contrôler les voitures remplies à 12 L.
+- Freinage : généraliser le DOT 5.1, purge Mistral toutes les 4 h.
+- Pneus : la Libeccio passe aux nouvelles couvertures à 90 °C.
+- Sécurité : refaire l'exercice d'évacuation avant Sainte-Baume.
+- Télémétrie : tous les ECU en firmware 4.7.2 avant la prochaine séance officielle.
+
+Prochaine réunion le 26/06.

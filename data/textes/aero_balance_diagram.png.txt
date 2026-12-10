@@ -1,0 +1,12 @@
+# Équilibre aérodynamique par configuration — Sirocco S25
+
+| Configuration | Aile AR | Appui 200 km/h | Équilibre AV |
+| :--- | :---: | :---: | :---: |
+| Haute charge | 14° | 650 kgf | 43 % |
+| Intermédiaire | 12° | 620 kgf | 44 % |
+| Faible traînée | 7° | 540 kgf | 46 % |
+
+*Résultats de l'essai en soufflerie du 10/02/2026. La configuration intermédiaire correspond à la valeur de 620 kgf de la fiche technique.*
+
+**Description :**
+L'image ne contient pas de schéma ou de courbe, mais uniquement un tableau de données. Ce tableau présente les résultats d'essais en soufflerie comparant trois configurations aérodynamiques (haute charge, intermédiaire, faible traînée) en fonction de l'angle d'attaque de l'aile avant, de l'appui généré à 200 km/h et de la répartition de cet effort entre les essieux avant et arrière.

@@ -1,0 +1,16 @@
+Pressions de pneus — Libeccio L24
+Réf. : PNEU-L24-01  |  Révision : A  |  Date : 08/01/2026  |  Véhicule : Libeccio L24
+Dimensions : 250/570-13 AV, 340/600-13 AR.
+Composé
+Visée à chaud AV
+Visée à chaud AR
+S
+1,35 bar
+1,30 bar
+M
+1,40 bar
+1,35 bar
+P
+1,25 bar
+1,20 bar
+Départ à froid en composé M : 1,12 bar AV et 1,08 bar AR.

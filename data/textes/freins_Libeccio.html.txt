@@ -1,0 +1,63 @@
+Freins — Libeccio L24
+
+## Freins — Libeccio L24
+
+Réf.
+
+ : SPEC-BRK-L24  |  
+
+Révision
+
+ : A  |  
+
+Date
+
+ : 29/01/2026  |  
+
+Véhicule
+
+ : Libeccio L24
+
+Élément
+
+Avant
+
+Arrière
+
+Disque carbone
+
+278 mm
+
+266 mm
+
+Étrier
+
+4 pistons
+
+2 pistons
+
+Paramètre
+
+Valeur
+
+Répartition de freinage par défaut
+
+56 % avant
+
+Température disque : plage
+
+400–800 °C
+
+Température disque : alerte
+
+900 °C
+
+Liquide
+
+DOT 5.1
+
+ABS
+
+Non équipé
+
+La répartition se règle depuis le volant par pas de 0,5 %.

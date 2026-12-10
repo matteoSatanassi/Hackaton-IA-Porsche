@@ -1,0 +1,39 @@
+Calibration des wastegates (turbos)
+
+ÉCURIE CALANQUES RACING — Documentation technique
+
+## Calibration des wastegates (turbos)
+
+Réf.
+
+ : PRO-M26-TURBO-02  |  
+
+Révision
+
+ : A  |  
+
+Date
+
+ : 30/11/2025  |  
+
+Véhicule
+
+ : Mistral M26
+
+Procédure applicable aux V8T de la Mistral M26 après remplacement d'un turbo ou apparition du code E214.
+
+Moteur à l'arrêt, clé sur ON, brancher le logiciel de diagnostic ECR-Diag.
+
+Lancer « Calibration wastegate » : l'ECU commande l'ouverture complète puis la fermeture complète.
+
+Vérifier que la course mesurée est de 18,0 ± 0,5 mm.
+
+Si la course est hors tolérance, régler la longueur de tige de l'actionneur.
+
+Effacer le code E214, rouler en essai et vérifier la pression de suralimentation à 1,45 bar maximum.
+
+ATTENTION —
+
+ Ne jamais dépasser 1,55 bar de suralimentation : le code E205 impose la coupure.
+
+Document interne ECR — diffusion restreinte — fictif (hackathon)

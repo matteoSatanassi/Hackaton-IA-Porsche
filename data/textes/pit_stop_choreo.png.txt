@@ -1,0 +1,18 @@
+**Titre :**
+Chorégraphie de l'arrêt au stand — Mistral M26 (vue de dessus)
+
+**Texte et valeurs dans le schéma :**
+*   Ravitailleur
+*   Méca AVG
+*   Méca AVD
+*   12 L/s
+*   140 N·m (x4)
+*   Mistral M26 sur repère
+*   Méca ARG
+*   Méca ARD
+
+**Légende :**
+Fig. 9 — Positions des mécaniciens lors d'un arrêt. Temps cible 38 s (4 roues + 40 L). Couple de serrage des écrous : 140 N·m.
+
+**Description du schéma :**
+Ce schéma illustre la disposition spatiale (vue de dessus) de l'équipe lors d'un arrêt au stand. Il montre la position de la voiture ("Mistral M26 sur repère") au centre, entourée par quatre mécaniciens positionnés aux quatre coins (AVG, AVD, ARG, ARD). Chaque mécanicien est relié par une flèche au centre, indiquant un couple de serrage de 140 N·m. Un ravitailleur est positionné au-dessus, effectuant un débit de 12 L/s vers la voiture.

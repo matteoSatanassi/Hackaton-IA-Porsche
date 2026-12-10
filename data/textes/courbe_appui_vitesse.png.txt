@@ -1,0 +1,12 @@
+Appui aérodynamique en fonction de la vitesse — Mistral cran 4
+
+Appui (kgf)
+Vitesse (km/h)
+
+Légende :
+Appui (kgf)
+
+Fig. 7 — Courbe d'appui de la Mistral M26 en configuration cran 4. À 200 km/h, l'appui est de 360 kgf. L'appui varie avec le carré de la vitesse.
+
+Description du graphique :
+Le graphique montre l'évolution de l'appui aérodynamique (exprimé en kgf) en fonction de la vitesse (exprimée en km/h) pour le Mistral M26 en configuration cran 4. La courbe, de forme linéaire sur cette échelle, indique que l'appui augmente de manière significative et non linéaire (proportionnellement au carré de la vitesse, comme mentionné dans la légende) à mesure que la vitesse augmente, passant d'environ 90 kgf à 100 km/h à environ 810 kgf à 300 km/h.

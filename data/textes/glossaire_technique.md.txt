@@ -1,0 +1,18 @@
+# Glossaire technique de l'écurie
+
+**Réf. :** GLO-01  
+**Révision :** B  
+**Date :** 14/02/2026  
+**Véhicule :** Toutes  
+
+| Terme | Définition |
+|---|---|
+| BoP | Balance of Performance : équilibrage des performances par le règlement |
+| Fade | Perte d'efficacité des freins par surchauffe |
+| Rake | Différence de hauteur de caisse entre l'arrière et l'avant |
+| Shift cut | Coupure d'allumage pendant un passage de rapport |
+| Cross-weight | Pourcentage de masse sur une diagonale |
+| Blistering | Cloques sur la bande de roulement du pneu surchauffé |
+| Dry-break | Coupleur à sec de ravitaillement sans fuite |
+| Trail-braking | Freinage progressif prolongé en entrée de virage |
+| TSB | Bulletin technique (Technical Service Bulletin) |

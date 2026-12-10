@@ -1,0 +1,30 @@
+# Rapport de séance — Essais libres 2, Calanques, Mistral M26
+
+**Réf. :** RS-M26-0313-FP2  
+**Date :** 13/03/2026  
+**Véhicule :** Mistral M26  
+
+Date : 13/03/2026. Pilote : P. Almeras. Conditions : sec, air 17 °C, piste 24 °C. Pneus : composé M, pressions de départ 1,55 / 1,50 bar. Aile arrière cran 4.
+
+| Tour | Temps | T huile max (°C) | T eau max (°C) | Conso (L) |
+|---|---|---|---|---|
+| 1 | 1:49,8 | 104 | 90 | 3,9 |
+| 2 | 1:47,0 | 104 | 90 | 3,9 |
+| 3 | 1:46,9 | 105 | 90 | 3,9 |
+| 4 | 1:46,8 | 106 | 91 | 3,9 |
+| 5 | 1:46,7 | 107 | 91 | 3,9 |
+| 6 | 1:47,0 | 108 | 92 | 3,9 |
+| 7 | 1:47,0 | 109 | 92 | 3,9 |
+| 8 | 1:46,9 | 110 | 92 | 3,9 |
+| 9 | 1:46,9 | 111 | 93 | 3,9 |
+| 10 | 1:46,8 | 112 | 93 | 3,9 |
+| 11 | 1:46,8 | 113 | 94 | 3,9 |
+| 12 | 1:47,1 | 113 | 94 | 3,9 |
+
+
+## Observations
+
+- Meilleur tour : 1:46,7.
+- Pressions à chaud relevées au stand : AVG 1,86, AVD 1,84, ARG 1,92, ARD 1,81 bar. L'arrière gauche est trop haute (cible 1,80 bar).
+- Température d'huile maximale 114 °C : dans la plage nominale (100–115 °C).
+- Consommation moyenne 3,9 L par tour sur ce circuit.

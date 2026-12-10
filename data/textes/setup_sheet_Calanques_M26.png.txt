@@ -1,0 +1,16 @@
+**Fiche de réglage — Mistral M26 — Circuit des Calanques**
+
+| Paramètre | Avant | Arrière |
+| :--- | :--- | :--- |
+| Carrossage | -3,8° | -2,6° |
+| Pincement | +1,0 mm | -3,0 mm |
+| Hauteur de caisse | 72 mm | 78 mm |
+| Amortisseur compression | 12 clics | 10 clics |
+| Amortisseur détente | 14 clics | 13 clics |
+| Barre antiroulis | 3 | 2 |
+| Aile arrière | — | cran 4 (9,5°) |
+| Pressions à chaud visées | 1,85 bar | 1,80 bar |
+
+*Séance : essais libres du 11/03/2026. Pilote : P. Almeras. Conditions : sec, 17 °C air / 24 °C piste. Réglage jugé « équilibré » par le pilote.*
+
+**Description :** L'image ne contient pas de schéma ou de courbe, elle présente uniquement un tableau de données textuelles détaillant les réglages mécaniques d'une voiture de course.

@@ -1,0 +1,34 @@
+# Spécifications moteur ECR-V8T (Mistral M26)
+
+**Réf. :** SPEC-V8T-002  
+**Révision :** B  
+**Date :** 12/02/2026  
+**Véhicule :** Mistral M26  
+
+
+## Caractéristiques générales
+
+| Paramètre | Valeur |
+|---|---|
+| Architecture | V8 90° biturbo |
+| Cylindrée | 3 982 cm³ |
+| Alésage × course | 86,0 × 85,7 mm |
+| Puissance maximale | 410 kW (557 ch) à 6 900 tr/min |
+| Couple maximal | 700 N·m à 5 200 tr/min |
+| Régime limiteur | 7 800 tr/min |
+| Pression de suralimentation maximale | 1,45 bar |
+| Lubrification | Carter sec, 2 étages de récupération |
+| Huile préconisée | ECR Racing 10W-60 |
+| Capacité huile (filtre compris) | 11,5 L |
+
+
+## Plages de fonctionnement
+
+| Grandeur | Nominal | Alerte | Arrêt immédiat |
+|---|---|---|---|
+| Température huile | 100–115 °C | 130 °C | 145 °C |
+| Température eau | 85–98 °C | 108 °C | 115 °C |
+| Pression huile à chaud, 6 000 tr/min | ≥ 3,5 bar | < 3,0 bar | < 2,0 bar |
+| Pression huile au ralenti | ≥ 1,2 bar | < 1,2 bar | < 0,8 bar |
+
+> **Note** — La capacité d'huile de 11,5 L remplace la valeur de 12,0 L indiquée dans le manuel MAN-V8T-001 rév. 1 (voir TSB-014).

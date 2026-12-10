@@ -1,0 +1,12 @@
+# Électricité statique et carburant
+
+**Réf. :** SEC-ESD-01  
+**Révision :** A  
+**Date :** 11/12/2025  
+**Véhicule :** Toutes  
+
+Le ravitaillement génère de l'électricité statique. La voiture, la rampe de ravitaillement et le ravitailleur doivent être au même potentiel.
+
+- Toujours connecter le câble de mise à la terre avant le coupleur.
+- Interdiction des vêtements synthétiques non ignifugés.
+- Ne jamais transvaser du carburant dans un bidon en plastique non homologué.

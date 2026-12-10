@@ -1,0 +1,19 @@
+Procédure de purge des freins — Mistral M26 — rév. C
+Réf. : PRO-M26-BRK-02  |  Révision : C  |  Date : 03/02/2026  |  Véhicule : Mistral M26
+Cette révision remplace la rév. B. Elle intègre le passage au liquide DOT 5.1 (voir note de service NS-2026-004).
+Paramètre
+Valeur
+Liquide
+DOT 5.1
+Périodicité
+toutes les 4 heures de roulage et avant chaque meeting
+Couple de la vis de purge
+8 N·m
+Pression de purge
+2,0 bar
+1. Vidanger entièrement le réservoir et le remplir de DOT 5.1 neuf.
+2. Purger dans l'ordre : arrière droit, arrière gauche, avant droit, avant gauche.
+3. Purger au moins 250 mL par étrier, jusqu'à disparition des bulles.
+4. Serrer les vis de purge à 8 N·m.
+5. Vérifier la course de la pédale : elle doit être ferme dès la première pression.
+ATTENTION — Ne jamais mélanger le DOT 4 et le DOT 5.1 : en cas de doute, vidanger tout le circuit.

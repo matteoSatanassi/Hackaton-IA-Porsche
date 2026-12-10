@@ -1,0 +1,11 @@
+# Stockage et gestion du parc de pneus
+
+**Réf. :** PRO-TYR-STO  
+**Révision :** A  
+**Date :** 02/10/2025  
+**Véhicule :** Toutes  
+
+- Stockage entre 15 et 25 °C, à l'abri de la lumière, pneus à plat ou suspendus.
+- Durée maximale de stockage avant déclassement : 12 mois.
+- Pneus de plus de 8 mois : réservés aux essais libres, jamais en qualifications.
+- Chaque pneu a un numéro de série, enregistré dans le carnet de pneus avec ses kilomètres.

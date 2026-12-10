@@ -1,0 +1,13 @@
+# Levage et travail sous voiture
+
+**Réf. :** SEC-LFT-01  
+**Révision :** B  
+**Date :** 14/01/2026  
+**Véhicule :** Toutes  
+
+> ⚠️ **ATTENTION** — Ne jamais travailler sous une voiture soutenue uniquement par un vérin : toujours poser des chandelles.
+
+- Vérins hydrauliques de 2 t, deux vérins minimum. Points de levage : marquage jaune sous le châssis.
+- Chandelles de sécurité calées avant toute intervention sous la voiture.
+- Cales de roues sur les roues restant au sol.
+- Aucun levage pendant un ravitaillement ou avec le moteur en marche.

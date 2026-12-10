@@ -1,0 +1,26 @@
+# Sécurité du ravitaillement en carburant
+
+**Réf. :** SEC-FUEL-01  
+**Révision :** C  
+**Date :** 07/01/2026  
+**Véhicule :** Toutes  
+
+> ⚠️ **ATTENTION** — Le carburant est inflammable. Aucune source d'inflammation dans un rayon de 3 mètres : pas de téléphone, pas de cigarette, pas d'outil électrique.
+
+
+## Équipement
+
+- Combinaison ignifugée, gants ignifuges, visière et cagoule pour le ravitailleur.
+- Deux extincteurs poudre de 6 kg à moins de 5 mètres, un opérateur dédié.
+- Câble de mise à la terre connecté à la voiture avant le raccordement.
+
+
+## Procédure
+
+1. Moteur arrêté, coupe-circuit actionné, pilote au poste ou sorti selon la consigne du chef de stand.
+2. Connecter la mise à la terre.
+3. Raccorder le coupleur à sec (dry-break) du ravitaillement.
+4. Débit maximal de ravitaillement : 12 L/s.
+5. Après le ravitaillement, déconnecter le coupleur puis la mise à la terre. Contrôler l'absence de fuite.
+
+Toute fuite ou projection de carburant : arrêter immédiatement, éloigner la voiture, nettoyer à la sciure absorbante.

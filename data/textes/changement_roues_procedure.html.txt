@@ -1,0 +1,57 @@
+Changement de roues — couples et procédure
+
+ÉCURIE CALANQUES RACING — Documentation technique
+
+## Changement de roues — couples et procédure
+
+Réf.
+
+ : PRO-WHL-01  |  
+
+Révision
+
+ : C  |  
+
+Date
+
+ : 16/04/2026  |  
+
+Véhicule
+
+ : Toutes
+
+Voiture
+
+Fixation
+
+Couple de serrage
+
+Mistral M26
+
+5 goujons, écrous M14×1,5
+
+140 N·m
+
+Sirocco S25
+
+Écrou central
+
+480 N·m
+
+Libeccio L24
+
+Écrou central
+
+350 N·m
+
+Voiture sur vérins, cales sur les roues au sol.
+
+Desserrer au pistolet puis déposer la roue.
+
+Contrôler les goujons ou le filetage de l'écrou central.
+
+Reposer la roue et serrer à la clé dynamométrique au couple indiqué.
+
+Contrôler le couple après 5 tours de roulage.
+
+Document interne ECR — diffusion restreinte — fictif (hackathon)

@@ -1,0 +1,10 @@
+# Brouillon — notes changement de roue (non validé)
+
+**Réf. :** BROUILLON  
+**Date :** 10/11/2025  
+**Véhicule :** Mistral M26  
+
+Notes personnelles de l'atelier, à ne pas diffuser : serrage des écrous Mistral à 120 N·m ?? à confirmer avec l'ingénieur. Contrôle à 5 tours.
+
+- Penser à graisser les goujons.
+- Vérifier clé dynamométrique étalonnée.

@@ -1,0 +1,15 @@
+# Consommation moyenne par tour et par circuit
+
+**Réf. :** FLU-CONS-2026  
+**Révision :** A  
+**Date :** 15/04/2026  
+**Véhicule :** Toutes  
+
+| Circuit | Mistral M26 (L/tour) | Sirocco S25 (L/tour) | Libeccio L24 (L/tour) |
+|---|---|---|---|
+| Calanques | 3,9 | 3,2 | 2,4 |
+| Mont-Faron | 5,6 | 4,6 | 3,4 |
+| Rade | 3,0 | 2,5 | 1,9 |
+| Sainte-Baume | 6,1 | 5,0 | 3,8 |
+
+Valeurs moyennes sur 10 tours en conditions sèches. Ajouter 8 % en cas de pluie, ajouter 5 % avec l'aile au cran maximal.

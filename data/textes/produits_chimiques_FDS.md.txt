@@ -1,0 +1,13 @@
+# Produits chimiques de l'atelier — risques et premiers secours
+
+**Réf. :** SEC-CHM-01  
+**Révision :** A  
+**Date :** 12/11/2025  
+**Véhicule :** Toutes  
+
+| Produit | Risque | Premiers secours |
+|---|---|---|
+| Liquide de frein DOT 5.1 | Irritant pour les yeux et la peau | Rincer à l'eau 15 minutes |
+| Carburant ECR-F102 | Très inflammable, toxique par inhalation | Air frais ; ne pas faire vomir en cas d'ingestion |
+| Liquide de refroidissement (glycol) | Toxique en cas d'ingestion | Appeler le 15 |
+| Huile moteur usagée | Irritant, brûlure si > 60 °C | Rincer la peau au savon |
