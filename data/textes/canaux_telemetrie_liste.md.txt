@@ -1,0 +1,47 @@
+# Liste des canaux de télémétrie enregistrés
+
+**Réf. :** TEL-CH-2026  
+**Révision :** C  
+**Date :** 18/02/2026  
+**Véhicule :** Mistral M26 / Sirocco S25  
+
+Liste des principaux canaux du calculateur ECR-M5. Les plages typiques sont données pour la Mistral M26, sauf mention contraire.
+
+| Canal | Unité | Fréquence (Hz) | Plage typique |
+|---|---|---|---|
+| Engine_RPM | tr/min | 100 | 1 500–7 800 |
+| Throttle_Pos | % | 100 | 0–100 |
+| Boost_Press | bar | 50 | 0–1,45 (M26) |
+| Oil_Press | bar | 20 | 3,5–6,0 |
+| Oil_Temp | °C | 10 | 100–115 (M26) |
+| Water_Temp | °C | 10 | 85–98 (M26) |
+| Fuel_Press_Low | bar | 20 | 4,5–5,5 |
+| Fuel_Press_Rail | bar | 50 | 180–250 (S25) |
+| Fuel_Level | L | 5 | 0–120 |
+| Exh_Temp_B1 | °C | 20 | 600–950 |
+| Exh_Temp_B2 | °C | 20 | 600–950 |
+| Lambda_B1 | λ | 50 | 0,85–1,00 |
+| Speed_Wheel_FL | km/h | 200 | 0–300 |
+| Speed_Wheel_FR | km/h | 200 | 0–300 |
+| Speed_Wheel_RL | km/h | 200 | 0–300 |
+| Speed_Wheel_RR | km/h | 200 | 0–300 |
+| Brake_Press_F | bar | 200 | 0–120 |
+| Brake_Press_R | bar | 200 | 0–80 |
+| Brake_Temp_FL | °C | 20 | 350–650 (M26) |
+| Brake_Temp_FR | °C | 20 | 350–650 (M26) |
+| Tyre_Temp_FL_In | °C | 20 | 85–105 |
+| Tyre_Temp_FL_Mid | °C | 20 | 85–100 |
+| Tyre_Temp_FL_Out | °C | 20 | 80–98 |
+| Tyre_Press_FL | bar | 10 | 1,55–1,95 |
+| Steering_Angle | ° | 200 | −270–+270 |
+| Acc_Lat | g | 200 | −2,2–+2,2 |
+| Acc_Long | g | 200 | −2,0–+1,2 |
+| Acc_Vert | g | 200 | 0,5–2,5 |
+| Damper_Pos_FL | mm | 500 | 0–60 |
+| Damper_Pos_FR | mm | 500 | 0–60 |
+| Ride_Height_F | mm | 100 | 60–80 |
+| Gear | rapport | 100 | 0–6 |
+| Batt_Volt | V | 10 | 13,2–14,4 |
+| GBX_Oil_Temp | °C | 10 | 80–110 |
+| Diff_Temp | °C | 10 | 60–120 |
+| Clutch_Pos | % | 100 | 0–100 |

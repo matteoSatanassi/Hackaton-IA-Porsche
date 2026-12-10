@@ -1,0 +1,10 @@
+Rapport d'incident — perte d'efficacité des freins (Mont-Faron)
+Réf. : INC-2026-024  |  Date : 14/05/2026  |  Véhicule : Mistral M26
+Le 13/05/2026, lors des essais sur l'autodrome du Mont-Faron, la Mistral M26 a signalé une pédale longue au tour 7 en bout de ligne
+droite.
+Température du disque avant gauche relevée : 780 °C (alerte à 720 °C).
+Plaquettes avant : épaisseur résiduelle 3,4 mm.
+Conduit de refroidissement avant gauche obstrué à 60 % par un morceau de plastique.
+Causes et actions
+La cause est l'obstruction du conduit. Actions : nettoyage du conduit, remplacement des plaquettes avant, et passage du conduit
+avant de Ø 95 mm à Ø 105 mm pour le Mont-Faron.

@@ -1,0 +1,27 @@
+# Remplacement des bougies et contrôle de l'allumage
+
+**Réf. :** FT-IGN-010  
+**Révision :** A  
+**Date :** 19/09/2025  
+**Véhicule :** Toutes  
+
+
+## Périodicité et valeurs
+
+| Voiture | Moteur | Remplacement tous les | Écartement | Couple de serrage |
+|---|---|---|---|---|
+| Mistral M26 | ECR-V8T | 3 000 km | 0,60 mm | 22 N·m |
+| Sirocco S25 | ECR-V6T | 2 000 km | 0,50 mm | 20 N·m |
+| Libeccio L24 | ECR-L4T | 1 500 km | 0,40 mm | 18 N·m |
+
+
+## Procédure
+
+1. Moteur froid (huile < 50 °C).
+2. Déposer les bobines et souffler les puits de bougie.
+3. Déposer les bougies avec une douille à rotule.
+4. Contrôler l'écartement à la jauge avant la repose.
+5. Visser à la main puis serrer au couple indiqué.
+6. Reposer les bobines, effacer les codes défaut.
+
+> **Note** — Une bougie à l'extrémité blanche indique un mélange trop pauvre ou un excès de température : consulter l'ingénieur moteur.

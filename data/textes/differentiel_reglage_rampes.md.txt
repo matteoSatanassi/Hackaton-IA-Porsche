@@ -1,0 +1,19 @@
+# Différentiel autobloquant — réglage des rampes et de la précharge
+
+**Réf. :** FT-DIFF-02  
+**Révision :** A  
+**Date :** 25/09/2025  
+**Véhicule :** Toutes  
+
+| Voiture | Rampe accélération | Rampe décélération | Précharge |
+|---|---|---|---|
+| Mistral M26 | 45° | 60° | 80 N·m |
+| Sirocco S25 | 40° | 65° | 60 N·m |
+| Libeccio L24 | 35° | 70° | 50 N·m |
+
+
+## Effets
+
+- Rampe d'accélération plus fermée (angle plus faible) : plus de blocage en traction, sous-virage en sortie de virage.
+- Rampe de décélération plus ouverte : plus d'entrée en virage stable, mais moins de rotation.
+- Précharge plus élevée : voiture plus stable mais usure accrue des disques.

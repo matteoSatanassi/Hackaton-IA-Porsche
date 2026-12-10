@@ -1,0 +1,20 @@
+# Pressions de pneus — Mistral M26
+
+**Réf. :** PNEU-M26-01  
+**Révision :** C  
+**Date :** 25/02/2026  
+**Véhicule :** Mistral M26  
+
+Dimensions : 300/680-18 AV, 310/710-18 AR. Composés disponibles : S (soft, bande rouge), M (medium, bande jaune) et P (pluie, bande bleue).
+
+| Composé | Pression visée à chaud AV | Pression visée à chaud AR |
+|---|---|---|
+| S (soft) | 1,80 bar | 1,75 bar |
+| M (medium) | 1,85 bar | 1,80 bar |
+| P (pluie) | 1,65 bar | 1,60 bar |
+
+Pression de départ à froid (pneus à 20 °C, sans couvertures) : 1,55 bar AV et 1,50 bar AR en composé M. Les pneus chauffent de 0,30 bar environ en roulage.
+
+Température de bande de roulement visée : 85–100 °C. Au-delà de 120 °C, risque de blistering.
+
+> ⚠️ **ATTENTION** — Ces valeurs sont celles de la Mistral M26. Elles ne s'appliquent ni à la Sirocco ni à la Libeccio.

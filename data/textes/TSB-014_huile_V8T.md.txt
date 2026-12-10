@@ -1,0 +1,22 @@
+# Bulletin technique TSB-014 — Correction de la capacité d'huile du V8T
+
+**Réf. :** TSB-014  
+**Date :** 10/02/2026  
+**Véhicule :** Mistral M26  
+
+
+## Objet
+
+Suite à la mesure sur banc du 04/02/2026, la capacité réelle en huile du moteur ECR-V8T (filtre compris, carter sec) est de 11,5 L et non de 12,0 L comme indiqué dans le manuel MAN-V8T-001 rév. 1.
+
+
+## Conséquences
+
+- Un sur-remplissage de 0,5 L provoque un moussage de l'huile au-delà de 7 000 tr/min.
+- Le niveau de référence est le repère MAX de la jauge, après 30 secondes de ralenti.
+- Les voitures remplies à 12,0 L entre juin 2025 et février 2026 doivent être contrôlées.
+
+
+## Action requise
+
+Mettre à jour les fiches de vidange. Application immédiate à partir du 10/02/2026.

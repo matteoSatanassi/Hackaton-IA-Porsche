@@ -1,0 +1,24 @@
+# Couples de serrage — moteur ECR-V8T
+
+**Réf. :** TQ-V8T-001  
+**Révision :** B  
+**Date :** 12/02/2026  
+**Véhicule :** Mistral M26  
+
+
+## Culasse
+
+Serrage en 4 étapes, en spirale depuis le centre : 30 N·m, puis 60 N·m, puis +90°, puis +90°. Les vis de culasse sont à usage unique.
+
+
+## Autres couples
+
+| Élément | Couple |
+|---|---|
+| Bougies | 22 N·m |
+| Bouchon de vidange réservoir | 25 N·m |
+| Filtre à huile | 25 N·m |
+| Collecteur d'échappement | 30 N·m |
+| Poulie de vilebrequin | 250 N·m + 60° |
+| Carter d'huile (vis M8) | 22 N·m |
+| Turbo sur collecteur | 35 N·m |

@@ -1,0 +1,13 @@
+Fiche réglage amortisseurs
+Réf. : SET-SHK-B  |  Révision : A  |  Date : 30/01/2026  |  Véhicule : Sirocco S25
+Valeurs de base à utiliser sur la voiture indiquée dans l'en-tête. Clics comptés depuis la position complètement fermée.
+Position
+Compression
+Détente
+Avant
+8 clics
+10 clics
+Arrière
+9 clics
+11 clics
+Note — Sur piste mouillée, ouvrir de 2 clics en compression à l'avant.

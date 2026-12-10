@@ -1,0 +1,21 @@
+Gamme des huiles ECR Racing
+Réf. : FLU-OIL-01  |  Révision : B  |  Date : 19/01/2026  |  Véhicule : Toutes
+Application
+Huile
+Capacité
+Moteur ECR-V8T
+ECR Racing 10W-60
+11,5 L
+Moteur ECR-V6T
+ECR Racing 0W-40
+9,0 L
+Moteur ECR-L4T
+ECR Racing 5W-40
+6,2 L
+Boîtes ECR-S6, ECR-P7, ECR-F6
+ECR Gear 75W-90
+3,2 / 2,8 / 1,9 L
+Différentiel
+ECR Diff 75W-140
+1,2 L (M26), 0,9 L (S25), 0,7 L (L24)
+Ne jamais mélanger des huiles de marques ou de viscosités différentes.

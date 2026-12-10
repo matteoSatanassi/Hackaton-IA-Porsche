@@ -1,0 +1,21 @@
+Géométrie de base — Sirocco S25
+Réf. : SET-S25-BASE  |  Révision : B  |  Date : 30/01/2026  |  Véhicule : Sirocco S25
+Paramètre
+Avant
+Arrière
+Carrossage
+−3,2°
+−2,0°
+Pincement total
+0,5 mm en ouverture
+2,0 mm en fermeture
+Hauteur de caisse
+55 mm
+68 mm
+Raideur de ressort
+250 N/mm
+280 N/mm
+Barre antiroulis (position)
+2
+3
+Les hauteurs de caisse sont mesurées sur le plancher plat, pneus à la pression de référence à froid, pilote à bord (lest de 75 kg).

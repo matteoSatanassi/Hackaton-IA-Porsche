@@ -1,0 +1,70 @@
+Codes défaut ECU ECR-M5 — Mistral M26
+Réf. : DTC-M26  |  Révision : E  |  Date : 15/01/2026  |  Véhicule : Mistral M26
+Liste des codes défaut du calculateur ECR-M5 de la Mistral M26. Les codes E214 et E305 sont propres à cette voiture.
+Code
+Désignation
+Cause probable
+Action
+E101
+Capteur pression collecteur (MAP)
+hors plage
+Connecteur C14 ou capteur
+Contrôler le connecteur ; remplacer le capteur si
+l'écart dépasse 5 kPa
+E102
+Capteur température air admission
+Câblage coupé ou capteur
+Mesurer la résistance du capteur (2,5 kΩ à 25 °C)
+E118
+Sonde lambda banc 1
+Sonde encrassée
+Nettoyer le connecteur, remplacer après 6 000 km
+E230
+Pression d'huile basse
+Niveau d'huile bas ou pompe
+ARRÊT IMMÉDIAT, contrôle niveau et filtre
+E231
+Température d'huile élevée (> 130
+°C)
+Radiateur d'huile obstrué
+Rentrer au stand, contrôler le radiateur
+E240
+Température d'eau élevée (> 108
+°C)
+Niveau d'eau, conduit obstrué
+Voir guide diagnostic surchauffe
+E312
+Cliquetis cylindre ou banc détecté
+Carburant non conforme ou
+boost excessif
+Contrôler le carburant et réduire la cartographie
+E410
+Tension batterie basse (< 11,8 V)
+Alternateur ou batterie
+Contrôler l'alternateur et la batterie
+E420
+Perte de communication CAN ECU–
+boîte
+Faisceau CAN
+Contrôler les connecteurs C21 et C22
+E205
+Pression de suralimentation
+excessive (> 1,55 bar)
+Wastegate bloquée
+Coupure moteur, inspecter les wastegates
+E214
+Wastegate gauche : position hors
+plage
+Actionneur ou tige déréglée
+Recalibrer les wastegates (procédure PRO-M26-
+TURBO-02)
+E215
+Wastegate droite : position hors
+plage
+Actionneur ou tige déréglée
+Recalibrer les wastegates
+E305
+Capteur vilebrequin : signal
+intermittent
+Capteur ou cible dentée
+Contrôler l'entrefer (0,8 mm) et le connecteur

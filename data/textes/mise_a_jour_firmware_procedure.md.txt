@@ -1,0 +1,16 @@
+# Mise à jour du firmware du calculateur
+
+**Réf. :** PRO-FW-01  
+**Révision :** B  
+**Date :** 09/02/2026  
+**Véhicule :** Mistral M26 / Sirocco S25  
+
+La version de référence en vigueur est ECR-FW 4.7.2. Toute voiture en version antérieure doit être mise à jour avant la prochaine séance officielle.
+
+1. Brancher une alimentation stabilisée ou vérifier que la batterie est à plus de 12,5 V.
+2. Sauvegarder la calibration actuelle (fichier .ecrcal).
+3. Lancer ECR-Diag > Calculateur > Mise à jour, puis sélectionner le fichier .ecrfw.
+4. Ne pas couper l'alimentation pendant les 12 minutes de la mise à jour.
+5. Recharger la calibration, vérifier l'absence de code défaut.
+
+> ⚠️ **ATTENTION** — Ne jamais mettre à jour le firmware pendant un meeting : le logger est inutilisable pendant 12 minutes.

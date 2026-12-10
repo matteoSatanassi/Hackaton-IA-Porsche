@@ -1,0 +1,9 @@
+# Balance of Performance — notes de l'ingénieur
+
+**Réf. :** NOTE-BOP  
+**Date :** 08/04/2026  
+**Véhicule :** Mistral M26 / Sirocco S25  
+
+La BoP 2026 limite la Mistral à 410 kW et impose 15 kg de lest supplémentaire à partir de la 3e épreuve. La Sirocco reste à 455 kW. Le lest est placé dans le plancher, côté passager.
+
+Impact : -0,08 s par tour environ pour le lest sur un tour de 1:47.

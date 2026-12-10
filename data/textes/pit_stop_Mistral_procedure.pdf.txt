@@ -1,0 +1,19 @@
+Procédure d'arrêt au stand — Mistral M26
+Réf. : PIT-M26-01  |  Révision : C  |  Date : 02/04/2026  |  Véhicule : Mistral M26
+Rôle
+Mission
+Chef de stand
+Donne le signal d'entrée et de sortie
+Mécanicien 1 à 4
+Un par roue : dépose et repose, pistolet 140 N·m
+Ravitailleur
+Ravitaillement en carburant
+Mécanicien de sécurité
+Extincteur et mise à la terre
+Temps cible de l'arrêt complet (4 roues + ravitaillement de 40 L) : 38 secondes. Le règlement impose un temps statique minimum de
+32 secondes.
+1. La voiture s'arrête sur le repère. Le chef de stand lève le panneau.
+2. Les 4 mécaniciens déposent les roues (5 écrous par roue).
+3. Ravitailleur raccorde le coupleur.
+4. Repose des roues neuves, contrôle du couple.
+5. Déconnexion du ravitaillement, panneau baissé, feu vert.

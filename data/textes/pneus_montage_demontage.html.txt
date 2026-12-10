@@ -1,0 +1,37 @@
+Montage et démontage des pneus sur jantes
+
+ÉCURIE CALANQUES RACING — Documentation technique
+
+## Montage et démontage des pneus sur jantes
+
+Réf.
+
+ : PRO-TYR-MNT  |  
+
+Révision
+
+ : A  |  
+
+Date
+
+ : 05/12/2025  |  
+
+Véhicule
+
+ : Toutes
+
+Dégonfler complètement, retirer le noyau de valve.
+
+Démonter avec la machine, talon protégé, sans levier métallique sur la jante.
+
+Contrôler l'état de la jante : toute fissure ou voile > 0,5 mm entraîne la mise au rebut.
+
+Monter le pneu neuf, graisser les talons au lubrifiant ECR-TL.
+
+Gonfler à l'azote à 2,0 bar pour seoir les talons, puis ajuster à la pression de départ.
+
+Équilibrer : masse maximale de contrepoids 60 g.
+
+Le sens de rotation est indiqué par la flèche sur le flanc. Les pneus pluie ne se montent jamais sur les jantes marquées « SLICK ».
+
+Document interne ECR — diffusion restreinte — fictif (hackathon)

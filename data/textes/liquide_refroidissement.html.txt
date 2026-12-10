@@ -1,0 +1,53 @@
+Liquide de refroidissement
+
+ÉCURIE CALANQUES RACING — Documentation technique
+
+## Liquide de refroidissement
+
+Réf.
+
+ : FLU-COOL-01  |  
+
+Révision
+
+ : A  |  
+
+Date
+
+ : 21/11/2025  |  
+
+Véhicule
+
+ : Toutes
+
+Voiture
+
+Capacité du circuit
+
+Mélange
+
+Mistral M26
+
+24 L
+
+70 % eau déminéralisée, 30 % glycol
+
+Sirocco S25
+
+18 L
+
+70 % eau déminéralisée, 30 % glycol
+
+Libeccio L24
+
+11 L
+
+75 % eau déminéralisée, 25 % glycol
+
+Pression du bouchon : 1,4 bar.
+
+Remplacement annuel ou après toute surchauffe supérieure à la température d'arrêt.
+
+Purge d'air : tourner moteur à 3 000 tr/min, bouchon ouvert, jusqu'à disparition des bulles (moteur froid uniquement).
+
+Document interne ECR — diffusion restreinte — fictif (hackathon)

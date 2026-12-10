@@ -1,0 +1,19 @@
+# Rapport d'incident — vibration de boîte, Sirocco S25 (Calanques)
+
+**Réf. :** INC-2026-017  
+**Date :** 23/04/2026  
+**Véhicule :** Sirocco S25  
+
+Le 22/04/2026 en essais libres au circuit des Calanques, le pilote signale une vibration à partir du 4e rapport à 6 500 tr/min.
+
+
+## Constat
+
+- Particules métalliques sur l'aimant du bouchon de vidange.
+- Analyse d'huile boîte : fer 62 ppm (limite 40 ppm).
+- Roulement de l'arbre secondaire (côté palier 2) piqué.
+
+
+## Action
+
+Remplacement du roulement et de l'huile (2,8 L ECR Gear 75W-90). Essais de validation sur 3 tours, sans vibration. Nouvelle analyse d'huile après 300 km.

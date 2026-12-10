@@ -1,0 +1,18 @@
+# Codes défaut calculateur — Libeccio L24
+
+**Réf. :** DTC-L24  
+**Révision :** B  
+**Date :** 11/12/2025  
+**Véhicule :** Libeccio L24  
+
+| Code | Désignation | Cause probable | Action |
+|---|---|---|---|
+| E101 | Capteur pression collecteur (MAP) hors plage | Connecteur C14 ou capteur | Contrôler le connecteur ; remplacer le capteur si l'écart dépasse 5 kPa |
+| E102 | Capteur température air admission | Câblage coupé ou capteur | Mesurer la résistance du capteur (2,5 kΩ à 25 °C) |
+| E118 | Sonde lambda banc 1 | Sonde encrassée | Nettoyer le connecteur, remplacer après 6 000 km |
+| E230 | Pression d'huile basse | Niveau d'huile bas ou pompe | ARRÊT IMMÉDIAT, contrôle niveau et filtre |
+| E231 | Température d'huile élevée (> 130 °C) | Radiateur d'huile obstrué | Rentrer au stand, contrôler le radiateur |
+| E214 | Capteur de position pédale d'accélérateur : désaccord entre les deux pistes | Capteur de pédale ou faisceau | Remplacer le capteur de pédale APP, recalibrer 0 % / 100 % |
+| E305 | Capteur d'arbre à cames : signal absent | Capteur ou connecteur | Contrôler le connecteur C07 et l'entrefer (0,6 mm) |
+| E410 | Tension batterie basse (< 11,8 V) | Alternateur ou batterie | Contrôler la batterie |
+| E611 | Surrégime détecté (> 9 000 tr/min) | Mauvaise rétrogradation | Inspection moteur obligatoire avant la prochaine sortie |

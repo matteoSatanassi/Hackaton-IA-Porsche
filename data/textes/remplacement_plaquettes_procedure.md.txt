@@ -1,0 +1,15 @@
+# Remplacement des plaquettes — Mistral M26
+
+**Réf. :** PRO-M26-PAD-01  
+**Révision :** B  
+**Date :** 24/02/2026  
+**Véhicule :** Mistral M26  
+
+1. Lever la voiture sur vérins, déposer la roue (voir procédure de changement de roues).
+2. Déposer l'étrier : 2 vis de fixation, couple de repose 85 N·m.
+3. Mesurer la garniture : remplacer si < 3,0 mm.
+4. Repousser les pistons avec l'outil ECR-T12.
+5. Poser les plaquettes neuves (AV : ECR-BP-M26-F, AR : ECR-BP-M26-R).
+6. Effectuer un rodage : 10 freinages progressifs de 200 à 80 km/h.
+
+> ⚠️ **ATTENTION** — Les disques peuvent dépasser 60 °C plusieurs minutes après le roulage : attendre ou porter des gants thermiques.

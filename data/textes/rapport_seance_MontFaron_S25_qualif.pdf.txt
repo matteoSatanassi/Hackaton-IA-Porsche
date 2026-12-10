@@ -1,0 +1,42 @@
+Rapport de séance — Qualifications, Mont-Faron, Sirocco S25
+Réf. : RS-S25-0516-Q  |  Date : 16/05/2026  |  Véhicule : Sirocco S25
+Date : 16/05/2026. Pilote : C. Ferrandi. Conditions : sec, air 24 °C, piste 38 °C. Configuration faible traînée : aile arrière 7°. Pneus :
+composé S.
+Tour
+Temps
+Vitesse de pointe (km/h)
+T frein AV max (°C)
+1
+1:58,3
+318
+780
+2
+1:55,1
+319
+792
+3
+1:55,2
+320
+804
+4
+1:54,9
+318
+816
+5
+1:55,1
+319
+828
+6
+1:55,3
+320
+840
+7
+1:55,3
+318
+852
+8
+1:54,9
+319
+864
+La vitesse de pointe de 320 km/h est atteinte en fin de ligne droite. La consommation relevée est de 4,6 L par tour. La température
+maximale de disque de frein avant est restée sous le seuil d'alerte de 1 000 °C.

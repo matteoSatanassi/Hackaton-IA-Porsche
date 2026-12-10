@@ -1,0 +1,17 @@
+# Couples de serrage de la suspension — Mistral M26
+
+**Réf. :** TQ-M26-SUS  
+**Révision :** C  
+**Date :** 08/04/2026  
+**Véhicule :** Mistral M26  
+
+| Élément | Couple |
+|---|---|
+| Vis de bras de suspension (triangles) | 95 N·m |
+| Fixation d'amortisseur | 45 N·m |
+| Barre antiroulis (chape) | 38 N·m |
+| Rotules | 55 N·m |
+| Écrous de roue (5 goujons) | 140 N·m |
+| Étrier de frein (2 vis) | 85 N·m |
+
+> ⚠️ **ATTENTION** — Le couple de 140 N·m des écrous de roue doit être contrôlé à la clé dynamométrique après chaque changement de roue.

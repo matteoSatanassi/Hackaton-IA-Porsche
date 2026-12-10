@@ -1,0 +1,33 @@
+Test aux brins de laine (tuft test)
+
+ÉCURIE CALANQUES RACING — Documentation technique
+
+## Test aux brins de laine (tuft test)
+
+Réf.
+
+ : PRO-AERO-TUFT  |  
+
+Révision
+
+ : A  |  
+
+Date
+
+ : 20/11/2025  |  
+
+Véhicule
+
+ : Toutes
+
+Coller des brins de laine de 8 cm sur le capot, le toit et l'aile arrière.
+
+Rouler à vitesse stabilisée de 160 km/h sur la ligne droite.
+
+Filmer avec la caméra embarquée.
+
+Rechercher les brins qui se décollent ou s'agitent : écoulement détaché.
+
+Le test détecte un décollement de l'écoulement sur l'aile : si les brins de l'extrados ne sont pas alignés, réduire l'angle de 1 cran.
+
+Document interne ECR — diffusion restreinte — fictif (hackathon)

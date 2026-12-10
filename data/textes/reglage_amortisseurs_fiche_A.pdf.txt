@@ -1,0 +1,13 @@
+Fiche réglage amortisseurs
+Réf. : SET-SHK-A  |  Révision : B  |  Date : 06/02/2026  |  Véhicule : Mistral M26
+Valeurs de base à utiliser sur la voiture indiquée dans l'en-tête. Clics comptés depuis la position complètement fermée.
+Position
+Compression
+Détente
+Avant
+12 clics
+14 clics
+Arrière
+10 clics
+13 clics
+Note — Sur piste mouillée, ouvrir de 3 clics en compression à l'avant.

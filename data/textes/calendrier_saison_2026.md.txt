@@ -1,0 +1,13 @@
+# Calendrier de la saison 2026
+
+**Réf. :** CAL-2026  
+**Date :** 10/12/2025  
+**Véhicule :** Toutes  
+
+| Date | Événement | Circuit |
+|---|---|---|
+| 13–15 mars | Manche 1 | Calanques |
+| 15–17 mai | Manche 2 | Mont-Faron |
+| 26–28 juin | Manche 3 | Rade |
+| 11–13 septembre | Manche 4 | Sainte-Baume |
+| 9–11 octobre | Finale | Calanques |

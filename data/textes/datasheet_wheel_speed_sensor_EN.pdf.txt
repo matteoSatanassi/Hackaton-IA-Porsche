@@ -1,0 +1,20 @@
+WSS-200 wheel speed sensor — datasheet (supplier)
+Ref. : WSS-200-DS  |  Revision : 3  |  Date : 01/09/2025  |  Vehicle : Toutes
+The WSS-200 is a Hall-effect wheel speed sensor for motorsport applications. It is installed on all three ECR cars (M26, S25, L24).
+Parameter
+Value
+Supply voltage
+5 V ± 5 %
+Operating temperature
+-40 to 150 °C (-40 to 302 °F)
+Output
+Digital square wave, 2 channels
+Air gap
+0.6–1.2 mm
+Max speed
+400 km/h (249 mph)
+Tightening torque
+6 N·m (53 lbf·in)
+Mass
+28 g
+Replace the sensor if the air gap cannot be brought within the specified range. Do not use thread locker on the sensor body.

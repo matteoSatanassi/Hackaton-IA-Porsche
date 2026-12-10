@@ -1,0 +1,11 @@
+# Stockage des fluides à l'atelier et au stand
+
+**Réf. :** FLU-STO-01  
+**Révision :** A  
+**Date :** 02/12/2025  
+**Véhicule :** Toutes  
+
+- Carburant : bidons métalliques homologués de 20 L, maximum 60 L en zone de stand.
+- Liquide de frein : bidon ouvert utilisable 6 mois maximum.
+- Huiles : armoire ventilée, températures entre 5 et 35 °C.
+- Déchets : huiles usagées et liquides de frein dans des fûts séparés.

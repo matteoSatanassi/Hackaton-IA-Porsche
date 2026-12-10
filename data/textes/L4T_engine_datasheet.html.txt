@@ -1,0 +1,59 @@
+Moteur ECR-L4T — fiche de données (Libeccio L24)
+
+## Moteur ECR-L4T — fiche de données (Libeccio L24)
+
+Réf.
+
+ : DS-L4T-007  |  
+
+Révision
+
+ : C  |  
+
+Date
+
+ : 20/01/2026  |  
+
+Véhicule
+
+ : Libeccio L24
+
+## Caractéristiques
+
+Paramètre
+
+Valeur
+
+Architecture
+
+4 cylindres en ligne turbo
+
+Cylindrée
+
+1 998 cm³
+
+Puissance maximale
+
+275 kW (374 ch) à 8 400 tr/min
+
+Couple maximal
+
+480 N·m à 6 000 tr/min
+
+Régime limiteur
+
+9 000 tr/min
+
+Pression de suralimentation maximale
+
+2,00 bar
+
+Huile
+
+ECR Racing 5W-40 — 6,2 L
+
+## Seuils
+
+Huile : nominale 95–110 °C, alerte 125 °C, arrêt 135 °C. Eau : nominale 80–92 °C, alerte 100 °C, arrêt 108 °C.
+
+Le moteur est scellé par le fournisseur du championnat : toute ouverture hors atelier agréé entraîne une disqualification.

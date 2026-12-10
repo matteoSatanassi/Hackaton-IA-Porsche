@@ -1,0 +1,11 @@
+Conduite à tenir en cas de feu moteur
+Réf. : SEC-FIRE-01  |  Révision : A  |  Date : 10/11/2025  |  Véhicule : Toutes
+ATTENTION — Ne jamais ouvrir le capot moteur d'une voiture en feu : l'apport d'air attise les flammes.
+1. Annoncer « FEU » par radio. Le pilote coupe l'allumage et actionne le coupe-circuit.
+2. Déclencher le système extincteur embarqué (poignée rouge extérieure ou bouton pilote).
+3. Évacuer le pilote (voir procédure d'évacuation).
+4. Attaquer les flammes avec 2 extincteurs à poudre par les ouïes d'aération, jamais depuis l'avant du compartiment.
+5. Après extinction, ne pas toucher la voiture pendant 30 minutes (risque de reprise de feu).
+6. Déclarer l'incident au chef d'écurie.
+Origines fréquentes de feu moteur : fuite d'huile sur échappement (> 600 °C), fuite de carburant haute pression (code E214 sur la
+Sirocco), court-circuit du faisceau.

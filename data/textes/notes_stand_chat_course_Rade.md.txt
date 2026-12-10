@@ -1,0 +1,16 @@
+# Notes de stand — course de la Rade (copie de la discussion d'équipe)
+
+**Source :** export de la messagerie du stand  
+**Date :** 27/06/2026  
+
+[14:02] Mat : pilote dit que ça sous-vire en sortie de l'épingle. On touche à quoi ?
+
+[14:03] Julie : barre AV un cran plus souple, et peut-être 1 degré d'aileron AV en plus.
+
+[14:07] Mat : pression AR gauche 1,41 à chaud, trop haute vs 1,35. On dégonfle de 0,05.
+
+[14:15] Julie : on a un code E214 sur la L24 !! (pédale)
+
+[14:16] Mat : ok c'est le capteur pédale, pas la wastegate comme sur la Mistral, on change le capteur.
+
+[14:31] Julie : conso OK, 1,9 L/tour, on tient sans arrêt carburant ... de toute façon pas de ravitaillement en F.

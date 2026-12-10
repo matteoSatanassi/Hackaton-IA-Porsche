@@ -1,0 +1,24 @@
+**Circuit de refroidissement — Mistral M26 (schéma)**
+
+**Pompe à eau**
+
+**Moteur V8T**
+85–98 °C nominal
+
+**Vase d'expansion**
+1,4 bar
+
+**dégazage**
+
+**eau chaude**
+
+**Radiateur latéral gauche**
+
+**eau chaude**
+
+**Radiateur latéral droit**
+
+Fig. 8 — Circuit de refroidissement de la Mistral M26 : capacité 24 L, mélange 70 % eau / 30 % glycol, pression du bouchon 1,4 bar.
+
+**Description du schéma :**
+Le schéma illustre le circuit de refroidissement d'un moteur. La pompe à eau envoie le fluide vers le moteur V8T. Depuis le moteur, le fluide chaud est dirigé vers un radiateur latéral gauche et un radiateur latéral droit. Une dérivation permet également le dégazage vers le vase d'expansion situé en haut.

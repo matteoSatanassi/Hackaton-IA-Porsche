@@ -1,0 +1,49 @@
+Pressions de pneus — Sirocco S25
+
+## Pressions de pneus — Sirocco S25
+
+Réf.
+
+ : PNEU-S25-01  |  
+
+Révision
+
+ : B  |  
+
+Date
+
+ : 12/02/2026  |  
+
+Véhicule
+
+ : Sirocco S25
+
+Dimensions : 280/650-18 AV, 305/700-18 AR.
+
+Composé
+
+Visée à chaud AV
+
+Visée à chaud AR
+
+S
+
+1,65 bar
+
+1,60 bar
+
+M
+
+1,70 bar
+
+1,65 bar
+
+P
+
+1,55 bar
+
+1,50 bar
+
+Départ à froid en composé M : 1,40 bar AV et 1,36 bar AR (pneus à 20 °C).
+
+Température de bande de roulement visée : 90–105 °C.

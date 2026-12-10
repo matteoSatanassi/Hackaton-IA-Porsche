@@ -1,0 +1,20 @@
+# Seuils d'alarme de télémétrie par voiture
+
+**Réf. :** TEL-ALM-01  
+**Révision :** B  
+**Date :** 03/03/2026  
+**Véhicule :** Toutes  
+
+| Grandeur | Mistral M26 | Sirocco S25 | Libeccio L24 |
+|---|---|---|---|
+| Température huile moteur : alerte | 130 °C | 135 °C | 125 °C |
+| Température huile moteur : arrêt | 145 °C | 150 °C | 135 °C |
+| Température eau : alerte | 108 °C | 105 °C | 100 °C |
+| Température eau : arrêt | 115 °C | 112 °C | 108 °C |
+| Pression de suralimentation maxi | 1,55 bar (coupure) | 1,90 bar (coupure) | 2,10 bar (coupure) |
+| Pression d'huile à chaud mini | 3,0 bar | 3,2 bar | 2,8 bar |
+| Tension batterie : alerte | 11,8 V | 11,8 V | 11,8 V |
+| Température disque de frein : alerte | 720 °C | 1 000 °C | 900 °C |
+| Température bande de roulement : alerte | 120 °C | 120 °C | 115 °C |
+
+> **Note** — Les seuils d'arrêt imposent un retour au stand immédiat par consigne radio.

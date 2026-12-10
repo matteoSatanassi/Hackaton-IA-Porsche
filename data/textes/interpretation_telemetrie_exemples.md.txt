@@ -1,0 +1,15 @@
+# Exemples d'interprétation de valeurs de capteurs
+
+**Réf. :** GD-TEL-02  
+**Révision :** A  
+**Date :** 02/04/2026  
+**Véhicule :** Toutes  
+
+| Valeur relevée | Voiture | Interprétation | Action |
+|---|---|---|---|
+| Boost 1,62 bar | Mistral M26 | Au-dessus du seuil de coupure (1,55 bar) : code E205 probable | Rentrer, inspecter les wastegates |
+| Température disque AV 740 °C | Mistral M26 | Au-dessus de l'alerte (720 °C) mais sous la zone de rupture | Contrôler le conduit de refroidissement, adapter la répartition |
+| Température disque AV 740 °C | Sirocco S25 | Normal : plage carbone 450–900 °C | Aucune |
+| Pression d'huile 2,6 bar à 6 000 tr/min | Mistral M26 | Sous le minimum de 3,0 bar : danger moteur | ARRÊT IMMÉDIAT |
+| Tension 11,5 V en roulage | Toutes | Alternateur HS ou courroie | Retour au stand, couper les consommateurs non essentiels |
+| Écart pression avant gauche/droite 0,15 bar | Mistral M26 | Fuite lente ou mauvaise pression de départ | Contrôle au stand |

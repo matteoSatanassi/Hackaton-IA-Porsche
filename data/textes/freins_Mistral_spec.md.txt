@@ -1,0 +1,23 @@
+# Système de freinage — Mistral M26
+
+**Réf. :** SPEC-BRK-M26  
+**Révision :** C  
+**Date :** 03/02/2026  
+**Véhicule :** Mistral M26  
+
+| Élément | Avant | Arrière |
+|---|---|---|
+| Disque (acier ventilé) | 380 × 34 mm | 355 × 32 mm |
+| Épaisseur minimale | 32,0 mm | 30,0 mm |
+| Étrier | 6 pistons | 4 pistons |
+| Plaquettes (composé / référence) | ECR-B7 / ECR-BP-M26-F | ECR-B5 / ECR-BP-M26-R |
+| Épaisseur minimale de garniture | 3,0 mm | 3,0 mm |
+
+| Paramètre | Valeur |
+|---|---|
+| Répartition de freinage par défaut | 58 % avant |
+| Température disque : plage normale | 350–650 °C |
+| Température disque : alerte | 720 °C |
+| Liquide | DOT 5.1 |
+| ABS | ABS course 12 niveaux de réglage |
+| Conduit de refroidissement avant | Ø 95 mm (standard) |

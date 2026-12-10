@@ -1,0 +1,11 @@
+# Format du débriefing de séance
+
+**Réf. :** PRO-DEB-01  
+**Révision :** A  
+**Date :** 12/11/2025  
+**Véhicule :** Toutes  
+
+1. Le pilote donne son ressenti (2 minutes) : sous-virage, survirage, freinage, stabilité.
+2. L'ingénieur de course présente la télémétrie (pressions, températures, consommation).
+3. Décisions de réglage, consignées dans la fiche de réglage.
+4. Actions pour la séance suivante.

@@ -1,0 +1,51 @@
+Géométrie de base — Libeccio L24
+
+## Géométrie de base — Libeccio L24
+
+Réf.
+
+ : SET-L24-BASE  |  
+
+Révision
+
+ : A  |  
+
+Date
+
+ : 14/01/2026  |  
+
+Véhicule
+
+ : Libeccio L24
+
+Paramètre
+
+Avant
+
+Arrière
+
+Carrossage
+
+−2,8°
+
+−1,6°
+
+Pincement total
+
+1,5 mm en ouverture
+
+2,5 mm en fermeture
+
+Hauteur de caisse
+
+38 mm
+
+52 mm
+
+Raideur de ressort
+
+120 N/mm
+
+160 N/mm
+
+Suspension à tirants (push-rod) avant et arrière. Le réglage de hauteur se fait par cales sous les ressorts.

@@ -1,0 +1,12 @@
+**Pressions de pneus à chaud visées — récapitulatif (composé M)**
+
+| Voiture | AV (bar) | AR (bar) | Départ à froid AV | Départ à froid AR |
+| :--- | :--- | :--- | :--- | :--- |
+| Mistral M26 | 1,85 | 1,80 | 1,55 | 1,50 |
+| Sirocco S25 | 1,70 | 1,65 | 1,40 | 1,36 |
+| Libeccio L24 | 1,40 | 1,35 | 1,12 | 1,08 |
+
+*Affiche d'atelier. Pressions mesurées immédiatement à l'arrivée au stand. Tolérance ±0,03 bar. Mise à jour du 02/03/2026.*
+
+**Description :**
+L'image présente un tableau récapitulatif des pressions de pneus (à chaud et à froid) pour trois modèles de voitures (Mistral M26, Sirocco S25, Libeccio L24), indiquées en bars pour les essieux avant (AV) et arrière (AR). Il n'y a pas de schéma ou de courbe, seulement un tableau de données techniques.

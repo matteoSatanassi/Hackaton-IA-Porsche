@@ -1,0 +1,23 @@
+Guide boîte ECR-P7 à palettes — Sirocco S25
+Réf. : GD-P7-004  |  Révision : B  |  Date : 15/10/2025  |  Véhicule : Sirocco S25
+La boîte ECR-P7 est une boîte 7 rapports à commande électro-hydraulique par palettes au volant. Elle est commune aux séries S25 et
+aux évolutions 2026.
+Paramètre
+Valeur
+Huile
+ECR Gear 75W-90
+Capacité
+2,8 L
+Vidange
+tous les 1 000 km
+Couple bouchon
+25 N·m
+Température d'huile : alerte
+120 °C
+Temps de shift cut
+35 ms
+Utilisation des palettes
+Palette droite : montée de rapport, palette gauche : rétrogradage.
+Les deux palettes simultanément : point mort.
+Sur la grille, le pilote utilise le bouton « LAUNCH » (départ lancé) avant de relâcher la palette d'embrayage.
+ATTENTION — Ne jamais engager un rapport moteur arrêté : risque de détérioration des fourchettes.

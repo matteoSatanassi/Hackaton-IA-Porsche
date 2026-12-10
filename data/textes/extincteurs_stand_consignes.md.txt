@@ -1,0 +1,17 @@
+# Extincteurs — stand et voitures
+
+**Réf. :** SEC-EXT-01  
+**Révision :** B  
+**Date :** 28/11/2025  
+**Véhicule :** Toutes  
+
+| Équipement | Détail |
+|---|---|
+| Extincteurs de stand | 2 extincteurs à poudre ABC de 6 kg + 1 extincteur CO2 de 2 kg (électronique) |
+| Contrôle | annuel, étiquette de vérification visible |
+| Système embarqué Mistral M26 | 4,0 kg d'agent FK-5-1-12 |
+| Système embarqué Sirocco S25 | 3,0 kg d'agent FK-5-1-12 |
+| Système embarqué Libeccio L24 | 2,0 kg d'agent FK-5-1-12 |
+
+- Le système embarqué se déclenche par la poignée rouge extérieure ou par le bouton du pilote.
+- Contrôle de la pression de la bouteille embarquée tous les 2 ans ou après tout déclenchement.

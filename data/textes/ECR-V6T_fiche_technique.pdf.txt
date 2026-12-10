@@ -1,0 +1,29 @@
+Fiche technique moteur ECR-V6T (Sirocco S25)
+Réf. : FT-V6T-101  |  Révision : A  |  Date : 03/11/2025  |  Véhicule : Sirocco S25
+Données principales
+Paramètre
+Valeur
+Architecture
+V6 60° biturbo
+Cylindrée
+2 994 cm³
+Puissance maximale
+455 kW (619 ch) à 8 100 tr/min
+Couple maximal
+720 N·m à 6 400 tr/min
+Régime limiteur
+8 500 tr/min
+Pression de suralimentation maximale
+1,80 bar
+Injection
+Directe haute pression, rail 250 bar
+Huile préconisée
+ECR Racing 0W-40
+Capacité huile (filtre compris)
+9,0 L
+Seuils thermiques
+Température d'huile nominale 105–120 °C. Alerte à 135 °C, arrêt immédiat à 150 °C. Température d'eau nominale 80–95 °C, alerte à
+105 °C, arrêt à 112 °C.
+La pression d'huile minimale à chaud à 7 000 tr/min est de 4,0 bar. En dessous de 3,2 bar, la voiture doit rentrer au stand.
+ATTENTION — Le V6T n'est pas interchangeable avec le V8T de la Mistral : les ECU, les faisceaux et les codes défaut
+sont différents.

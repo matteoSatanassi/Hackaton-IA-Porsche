@@ -1,0 +1,107 @@
+Rapport de séance — Essais, Circuit de la Rade, Libeccio L24
+
+## Rapport de séance — Essais, Circuit de la Rade, Libeccio L24
+
+Réf.
+
+ : RS-L24-0629  |  
+
+Date
+
+ : 30/06/2026  |  
+
+Véhicule
+
+ : Libeccio L24
+
+Date : 29/06/2026. Pilote : M. Giordano. Conditions : nuageux, air 21 °C. Aileron avant 24°, aileron arrière 38°. Pneus : composé M.
+
+Tour
+
+Temps
+
+T eau max (°C)
+
+T huile max (°C)
+
+1
+
+1:27,3
+
+84
+
+98
+
+2
+
+1:24,2
+
+84
+
+99
+
+3
+
+1:24,4
+
+85
+
+100
+
+4
+
+1:24,0
+
+86
+
+101
+
+5
+
+1:24,0
+
+87
+
+102
+
+6
+
+1:23,9
+
+88
+
+103
+
+7
+
+1:23,9
+
+88
+
+104
+
+8
+
+1:24,0
+
+89
+
+105
+
+9
+
+1:24,1
+
+90
+
+106
+
+10
+
+1:24,5
+
+91
+
+107
+
+Consommation relevée : 1,9 L par tour. Température d'huile maximale de 108 °C, sous le seuil d'alerte de 125 °C.

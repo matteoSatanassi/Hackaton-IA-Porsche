@@ -1,0 +1,27 @@
+# Boîte de vitesses ECR-S6 — Mistral M26
+
+**Réf. :** SPEC-S6-001  
+**Révision :** C  
+**Date :** 09/12/2025  
+**Véhicule :** Mistral M26  
+
+| Paramètre | Valeur |
+|---|---|
+| Type | Séquentielle 6 rapports, commande hydraulique |
+| Embrayage | Triple disque carbone |
+| Huile | ECR Gear 75W-90 |
+| Capacité huile | 3,2 L |
+| Vidange | tous les 1 500 km |
+| Couple bouchon de vidange | 25 N·m |
+| Température d'huile nominale | 80–110 °C |
+| Température d'huile : alerte | 125 °C |
+| Rapport final | 3,64 |
+
+
+## Rapports de boîte
+
+| Rapport | 1 | 2 | 3 | 4 | 5 | 6 |
+|---|---|---|---|---|---|---|
+| Rapport | 3,10 | 2,25 | 1,75 | 1,41 | 1,17 | 1,00 |
+
+> **Note** — Temps de coupure d'allumage (shift cut) de la Mistral : 60 ms.

@@ -1,0 +1,16 @@
+# Inventaire du stock d'atelier
+
+**Réf. :** INV-2026-05  
+**Date :** 02/05/2026  
+**Véhicule :** Toutes  
+
+| Référence | Désignation | Quantité en stock | Stock minimum |
+|---|---|---|---|
+| ECR-OF-V8-01 | Filtre à huile V8T | 14 | 6 |
+| ECR-BP-M26-F | Plaquettes avant Mistral (jeu) | 6 | 4 |
+| ECR-BP-S25-F | Plaquettes avant Sirocco (jeu) | 3 | 4 |
+| ECR-DK-M26-F | Disque avant Mistral | 2 | 2 |
+| ECR-WN-CL-S | Écrou central Sirocco | 8 | 8 |
+| ECR-SP-NGK-8 | Bougie V8T | 40 | 16 |
+
+> **Note** — Les plaquettes avant Sirocco sont sous le stock minimum : réapprovisionnement à lancer.

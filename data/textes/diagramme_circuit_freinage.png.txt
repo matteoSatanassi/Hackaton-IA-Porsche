@@ -1,0 +1,20 @@
+Voici la transcription fidèle du texte de l'image, suivie d'une brève description du schéma.
+
+**Texte de l'image :**
+
+Circuit de freinage — Mistral M26 (schéma)
+
+Pédale + maître-cylindre AV
+58 % AV
+Répartiteur (brake bias)
+Étrier AV gauche 6 pistons
+Étrier AV droit 6 pistons
+42 % AR
+Étrier AR gauche 4 pistons
+Étrier AR droit 4 pistons
+
+Fig. 3 — Schéma simplifié du circuit de freinage de la Mistral M26. Répartition par défaut 58 % avant / 42 % arrière. Liquide DOT 5.1.
+
+**Description du schéma :**
+
+Ce schéma illustre l'architecture simplifiée du circuit de freinage pour la Mistral M26. Il montre la répartition de la force de freinage (le "brake bias") gérée par un répartiteur : 58 % de la force est envoyée vers l'avant (deux étriers de 6 pistons) et 42 % vers l'arrière (deux étriers de 4 pistons), en partant de la pédale et du maître-cylindre avant.

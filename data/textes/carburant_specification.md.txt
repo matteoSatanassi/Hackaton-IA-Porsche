@@ -1,0 +1,15 @@
+# Spécification du carburant et capacités des réservoirs
+
+**Réf. :** FLU-FUEL-01  
+**Révision :** B  
+**Date :** 16/01/2026  
+**Véhicule :** Toutes  
+
+| Voiture | Carburant | Capacité du réservoir | Pression basse |
+|---|---|---|---|
+| Mistral M26 | ECR-F102 (102 RON, sans plomb) | 120 L | 5,0 bar |
+| Sirocco S25 | ECR-F102 (102 RON, sans plomb) | 75 L | 5,0 bar |
+| Libeccio L24 | FC-100 (carburant unique du championnat, 100 RON) | 52 L | 4,5 bar |
+
+- Un prélèvement de 1 L est conservé avant chaque meeting pour contrôle de conformité.
+- Un carburant non conforme provoque du cliquetis (code E312).

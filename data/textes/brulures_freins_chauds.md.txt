@@ -1,0 +1,13 @@
+# Risque de brûlure : disques et étriers chauds
+
+**Réf. :** SEC-HOT-01  
+**Révision :** A  
+**Date :** 30/01/2026  
+**Véhicule :** Toutes  
+
+- Les disques peuvent dépasser 650 °C (acier) ou 900 °C (carbone) en piste.
+- Attendre que le disque soit sous 60 °C (environ 15 minutes en flux d'air) avant de le toucher sans gants.
+- Ne jamais refroidir un disque chaud à l'eau : choc thermique, fissures.
+- Garder 1 mètre de distance de la roue pendant le changement de roues.
+
+Voir aussi les valeurs de température des freins par voiture dans les fiches de freinage.

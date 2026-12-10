@@ -1,0 +1,15 @@
+# Batterie et alternateur
+
+**Réf. :** FT-BAT-01  
+**Révision :** A  
+**Date :** 22/11/2025  
+**Véhicule :** Toutes  
+
+| Voiture | Batterie | Tension de charge normale | Alerte |
+|---|---|---|---|
+| Mistral M26 | 12 V, 30 Ah | 13,2–14,4 V | < 11,8 V |
+| Sirocco S25 | 12 V, 22 Ah | 13,2–14,4 V | < 11,8 V |
+| Libeccio L24 | 12 V, 12 Ah | 13,2–14,2 V | < 11,8 V |
+
+- Une tension au repos inférieure à 12,4 V impose la recharge avant la sortie.
+- Une tension de charge supérieure à 14,8 V indique un régulateur HS : couper le moteur.

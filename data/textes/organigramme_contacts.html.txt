@@ -1,0 +1,63 @@
+Organigramme et contacts de l'écurie
+
+## Organigramme et contacts de l'écurie
+
+Réf.
+
+ : ORG-2026  |  
+
+Révision
+
+ : B  |  
+
+Date
+
+ : 02/01/2026  |  
+
+Véhicule
+
+ : Toutes
+
+Fonction
+
+Nom
+
+Poste interne
+
+Chef d'écurie
+
+Hélène Marchetti
+
+101
+
+Ingénieur moteur
+
+Julien Roussel
+
+112
+
+Ingénieur châssis
+
+Sarah Benedetti
+
+113
+
+Ingénieur télémétrie
+
+Karim Ouali
+
+114
+
+Chef mécanicien
+
+Paul Giraud
+
+120
+
+Référent sécurité
+
+Léa Ventura
+
+130
+
+Personnages fictifs. En cas d'urgence, appeler le 15 ou utiliser le canal radio 3.

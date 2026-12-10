@@ -1,0 +1,45 @@
+Fuel rig FR-12 — equipment datasheet
+
+## Fuel rig FR-12 — equipment datasheet
+
+Ref.
+
+ : FR-12-DS  |  
+
+Revision
+
+ : 2  |  
+
+Date
+
+ : 15/10/2025  |  
+
+Vehicle
+
+ : Toutes
+
+Parameter
+
+Value
+
+Maximum flow rate
+
+12 L/s (3.2 US gal/s)
+
+Coupling
+
+2-inch dry-break
+
+Tank capacity
+
+60 L
+
+Earthing
+
+Mandatory, 10 mm² cable
+
+Operating pressure
+
+2.5 bar (36 psi)
+
+Use only with fuels approved by the championship. Inspect hoses before each meeting.

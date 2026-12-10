@@ -1,0 +1,13 @@
+**Géométrie de suspension — cotes de référence (vue de face, avant)**
+
+*   Amortisseur 45 N·m
+*   Triangle supérieur rotule 55 N·m
+*   Châssis (cellule)
+*   pincement 1,0 mm
+*   Roue + pneu carrossage -3,8°
+*   Triangle inférieur vis 95 N·m
+
+Fig. 2 — Vue de face du train avant (Mistral M26). Valeurs de la géométrie de base rév. D : carrossage -3,8°, chasse 7,2°, hauteur de caisse 72 mm.
+
+**Description du schéma :**
+Le schéma illustre la géométrie et les couples de serrage de référence pour le train avant d'un véhicule, vu de face. Il met en relation le châssis central avec les différents éléments de suspension (amortisseur, triangles supérieur et inférieur) et la roue. Les valeurs indiquées sont des couples de serrage (exprimés en N·m) pour les liaisons, ainsi que des réglages de géométrie (pincement et carrossage).

@@ -1,0 +1,20 @@
+# Pesée et équilibrage des masses (corner weights)
+
+**Réf. :** PRO-WGT-01  
+**Révision :** A  
+**Date :** 02/12/2025  
+**Véhicule :** Toutes  
+
+1. Placer la voiture sur la plate-forme de pesée plane, suspension déchargée.
+2. Pilote à bord ou lest équivalent de 75 kg.
+3. Pression des pneus à la pression de référence à froid.
+4. Relever les 4 masses, calculer la répartition avant/arrière et le cross-weight.
+5. Ajuster par les cales de ressorts.
+
+Le cross-weight cible est de 50,0 % (tolérance ±0,5 %). Un cross-weight hors tolérance donne une voiture qui tourne différemment à gauche et à droite.
+
+| Voiture | Répartition avant visée | Réservoir pour la pesée |
+|---|---|---|
+| Mistral M26 | 46 % | 20 L |
+| Sirocco S25 | 44 % | 15 L |
+| Libeccio L24 | 43 % | 10 L |

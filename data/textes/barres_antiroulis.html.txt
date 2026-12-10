@@ -1,0 +1,49 @@
+Barres antiroulis — positions et effets
+
+## Barres antiroulis — positions et effets
+
+Réf.
+
+ : FT-ARB-01  |  
+
+Révision
+
+ : A  |  
+
+Date
+
+ : 03/11/2025  |  
+
+Véhicule
+
+ : Toutes
+
+Voiture
+
+Positions disponibles
+
+Position de base (AV / AR)
+
+Mistral M26
+
+1 à 5
+
+3 / 2
+
+Sirocco S25
+
+1 à 4
+
+2 / 3
+
+Libeccio L24
+
+1 à 3
+
+2 / 2
+
+Raidir l'avant : plus de sous-virage.
+
+Raidir l'arrière : plus de survirage.
+
+Sur piste mouillée, passer l'avant d'une position vers le souple.

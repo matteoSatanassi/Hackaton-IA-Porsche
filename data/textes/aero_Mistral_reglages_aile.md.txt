@@ -1,0 +1,23 @@
+# Réglage de l'aile arrière — Mistral M26
+
+**Réf. :** AERO-M26-01  
+**Révision :** C  
+**Date :** 26/02/2026  
+**Véhicule :** Mistral M26  
+
+L'aile arrière de la Mistral se règle sur 7 crans. Le cran de base est le cran 4.
+
+| Cran | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+|---|---|---|---|---|---|---|---|
+| Angle | 5,5° | 7,0° | 8,5° | 9,5° | 11,0° | 12,5° | 14,0° |
+
+- Chaque cran supplémentaire apporte environ +20 kgf d'appui à 200 km/h et augmente la consommation.
+- Le Gurney est de 12 mm sur tous les crans.
+- Contrôler l'angle avec le gabarit ECR-AG7.
+
+| Circuit | Cran recommandé |
+|---|---|
+| Calanques | 4 |
+| Mont-Faron | 2 |
+| Rade | 6 |
+| Sainte-Baume | 5 |

@@ -1,0 +1,11 @@
+# Note de service NS-2026-004 — passage au liquide de frein DOT 5.1
+
+**Réf. :** NS-2026-004  
+**Date :** 03/02/2026  
+**Véhicule :** Toutes  
+
+À compter du 03/02/2026, toutes les voitures de l'écurie utilisent exclusivement du liquide de frein DOT 5.1. Le DOT 4 est retiré de l'atelier.
+
+- Raison : température d'ébullition à chaud de 260 °C au lieu de 230 °C.
+- Les procédures de purge sont mises à jour (Mistral : rév. C).
+- Les bidons de DOT 4 restants doivent être renvoyés au magasin.

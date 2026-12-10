@@ -1,0 +1,20 @@
+Calculateur ECR-M5 — présentation
+Réf. : ECU-M5-DS  |  Révision : D  |  Date : 28/01/2026  |  Véhicule : Mistral M26 / Sirocco S25
+Caractéristique
+Valeur
+Fréquence d'enregistrement maximale
+1 000 Hz
+Nombre de canaux enregistrés
+128
+Mémoire interne
+8 Go
+Bus CAN
+2 × 1 Mbit/s
+Version du firmware actuelle
+ECR-FW 4.7.2
+Tension d'alimentation
+9–16 V
+Liaison télémétrie vers le stand
+2,4 GHz, portée 4 km
+Le calculateur ECR-M5 équipe la Mistral M26 et, en version ECR-M5S, la Sirocco S25. La Libeccio L24 utilise le calculateur plus simple
+ECR-M3 (64 canaux, 500 Hz).

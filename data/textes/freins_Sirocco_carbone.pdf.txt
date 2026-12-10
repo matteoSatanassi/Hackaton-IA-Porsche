@@ -1,0 +1,31 @@
+Freinage carbone — Sirocco S25
+Réf. : SPEC-BRK-S25  |  Révision : B  |  Date : 16/12/2025  |  Véhicule : Sirocco S25
+Élément
+Avant
+Arrière
+Disque carbone
+355 × 32 mm
+340 × 30 mm
+Usure maximale admissible (totale)
+3,5 mm
+3,0 mm
+Étrier
+6 pistons
+4 pistons
+Plaquettes
+ECR-BP-S25-F
+ECR-BP-S25-R
+Paramètre
+Valeur
+Répartition de freinage par défaut
+54 % avant
+Température disque : plage de fonctionnement
+450–900 °C
+Température disque : alerte
+1 000 °C
+Liquide
+DOT 5.1
+ABS
+Non équipé
+ATTENTION — Un disque carbone en dessous de 400 °C a un coefficient de frottement réduit : freiner fort au tour de
+chauffe.

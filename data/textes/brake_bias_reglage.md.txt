@@ -1,0 +1,16 @@
+# Répartition de freinage (brake bias) — réglage
+
+**Réf. :** FT-BIAS-01  
+**Révision :** A  
+**Date :** 13/10/2025  
+**Véhicule :** Toutes  
+
+| Voiture | Valeur par défaut (avant) | Plage de réglage | Pas |
+|---|---|---|---|
+| Mistral M26 | 58 % | 54–62 % | 0,5 % |
+| Sirocco S25 | 54 % | 50–58 % | 0,5 % |
+| Libeccio L24 | 56 % | 52–60 % | 0,5 % |
+
+- Pluie : reculer la répartition de 2 points (plus vers l'arrière) pour éviter le blocage avant.
+- Réservoir presque vide : avancer de 1 point.
+- Pneus usés : reculer de 1 point.

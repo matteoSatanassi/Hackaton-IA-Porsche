@@ -1,0 +1,29 @@
+Calibration des capteurs de pression
+
+## Calibration des capteurs de pression
+
+Réf.
+
+ : PRO-CAL-PRS  |  
+
+Révision
+
+ : A  |  
+
+Date
+
+ : 04/11/2025  |  
+
+Véhicule
+
+ : Toutes
+
+Capteurs 0–10 bar, sortie 0,5–4,5 V. Calibration en deux points : 0 bar (atmosphère) et 5 bar (pompe de calibration).
+
+Déconnecter le capteur du circuit.
+
+Relever la tension à 0 bar : 0,5 V ± 0,05 V.
+
+Appliquer 5 bar : 2,5 V ± 0,05 V.
+
+Si hors tolérance, recalibrer dans ECR-Diag ; remplacer le capteur si l'écart persiste.

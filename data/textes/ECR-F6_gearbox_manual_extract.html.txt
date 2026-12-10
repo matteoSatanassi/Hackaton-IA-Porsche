@@ -1,0 +1,49 @@
+Boîte ECR-F6 — extrait du manuel (Libeccio L24)
+
+## Boîte ECR-F6 — extrait du manuel (Libeccio L24)
+
+Réf.
+
+ : MAN-F6-EXT  |  
+
+Révision
+
+ : A  |  
+
+Date
+
+ : 02/03/2026  |  
+
+Véhicule
+
+ : Libeccio L24
+
+Paramètre
+
+Valeur
+
+Type
+
+Séquentielle 6 rapports à palettes
+
+Huile
+
+ECR Gear 75W-90
+
+Capacité
+
+1,9 L
+
+Vidange
+
+tous les 800 km
+
+Couple bouchon
+
+20 N·m
+
+Shift cut
+
+45 ms
+
+La boîte est montée en position transversale arrière. Le différentiel est intégré au carter.

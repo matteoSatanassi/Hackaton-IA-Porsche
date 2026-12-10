@@ -1,0 +1,24 @@
+Voici la transcription fidèle du texte de l'image, suivie d'une description du graphique.
+
+**Texte de l'image :**
+
+Télémétrie — zone de freinage, virage 1 (Calanques, Mistral)
+
+**Légende :**
+*   Pression de frein AV (bar)
+*   Vitesse / 3 (km/h)
+
+**Axes :**
+*   Axe des Y : Pression (bar) / Vitesse+3
+*   Axe des X : Distance (m)
+
+**Légende en bas :**
+Fig. 6 — Trace du freinage à 250 → 110 km/h. Pic de pression avant 110 bar. Freinage trail-braking progressif à partir de 100 m.
+
+***
+
+**Description du graphique :**
+
+Ce graphique de télémétrie montre l'évolution de la pression de frein avant (en bar, courbe bleue) et de la vitesse (divisée par 3, en km/h, courbe orange) en fonction de la distance parcourue (en mètres) lors d'une phase de freinage dans un virage. 
+
+On observe que la vitesse (orange) diminue progressivement. En revanche, la pression de freinage (bleue) augmente fortement au milieu de la courbe pour atteindre un pic d'environ 110 bar vers les 75 mètres, avant de redescendre à zéro vers les 150 mètres. La légende indique qu'il s'agit d'un freinage en "trail-braking" progressif.

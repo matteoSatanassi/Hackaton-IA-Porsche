@@ -1,0 +1,29 @@
+# Procédure de vidange moteur — Mistral M26
+
+**Réf. :** PRO-M26-OIL-01  
+**Révision :** D  
+**Date :** 12/02/2026  
+**Véhicule :** Mistral M26  
+
+
+## Matériel
+
+- Huile ECR Racing 10W-60 — 12 L disponibles
+- Filtre ECR-OF-V8-01
+- Rondelle de bouchon
+- Clé dynamométrique
+
+
+## Étapes
+
+1. Rouler ou chauffer le moteur jusqu'à 70–80 °C d'huile.
+2. Couper le moteur, déposer le carénage inférieur, placer le bac de 20 L.
+3. Déposer le bouchon de vidange du réservoir (clé de 17) et laisser s'écouler 10 minutes.
+4. Déposer le filtre à huile (réf. ECR-OF-V8-01), huiler le joint du filtre neuf.
+5. Reposer le bouchon avec une rondelle neuve : couple 25 N·m.
+6. Serrer le filtre neuf à 25 N·m.
+7. Remplir avec 11,5 L d'huile ECR Racing 10W-60 (filtre compris).
+8. Démarrer 30 secondes, couper, attendre 2 minutes, contrôler le niveau (repère MAX).
+9. Prélever 100 mL d'huile usagée pour analyse (voir guide d'analyse d'huile).
+
+> ⚠️ **ATTENTION** — L'huile est à plus de 70 °C pendant la vidange : gants résistants à la chaleur obligatoires.

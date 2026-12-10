@@ -1,0 +1,16 @@
+# Contrôle de la hauteur du splitter
+
+**Réf. :** PRO-SPL-01  
+**Révision :** A  
+**Date :** 11/12/2025  
+**Véhicule :** Toutes  
+
+| Voiture | Hauteur splitter / garde au sol avant | Tolérance |
+|---|---|---|
+| Mistral M26 | 28 mm | ±1 mm |
+| Sirocco S25 | 35 mm | ±1 mm |
+| Libeccio L24 | 20 mm | ±0,5 mm |
+
+1. Voiture sur plate-forme plane, pneus à pression de référence.
+2. Mesurer au point le plus bas du splitter avec une cale étalon.
+3. Ajuster par la hauteur de caisse avant.

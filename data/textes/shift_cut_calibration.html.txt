@@ -1,0 +1,55 @@
+Calibration du shift cut
+
+ÉCURIE CALANQUES RACING — Documentation technique
+
+## Calibration du shift cut
+
+Réf.
+
+ : PRO-SC-01  |  
+
+Révision
+
+ : B  |  
+
+Date
+
+ : 21/11/2025  |  
+
+Véhicule
+
+ : Toutes
+
+Voiture
+
+Temps de coupure nominal
+
+Plage de réglage
+
+Mistral M26
+
+60 ms
+
+50–75 ms
+
+Sirocco S25
+
+35 ms
+
+30–45 ms
+
+Libeccio L24
+
+45 ms
+
+35–55 ms
+
+Brancher ECR-Diag et ouvrir « Boîte > Shift cut ».
+
+Sur piste, enregistrer 10 passages de rapports pleine charge.
+
+Si la perte de couple dépasse 8 %, réduire le temps de 5 ms.
+
+Valider par un second essai et sauvegarder la calibration dans le carnet électronique.
+
+Document interne ECR — diffusion restreinte — fictif (hackathon)

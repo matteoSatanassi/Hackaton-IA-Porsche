@@ -1,0 +1,17 @@
+# Vidange des boîtes de vitesses — récapitulatif
+
+**Réf. :** FT-GBX-OIL  
+**Révision :** B  
+**Date :** 05/02/2026  
+**Véhicule :** Toutes  
+
+| Voiture | Huile | Capacité | Périodicité | Couple du bouchon |
+|---|---|---|---|---|
+| Mistral M26 | ECR Gear 75W-90 | 3,2 L | 1 500 km | 25 N·m |
+| Sirocco S25 | ECR Gear 75W-90 | 2,8 L | 1 000 km | 25 N·m |
+| Libeccio L24 | ECR Gear 75W-90 | 1,9 L | 800 km | 20 N·m |
+
+1. Boîte chaude après un roulage de 3 tours.
+2. Vidanger par le bouchon inférieur, bac de 5 L.
+3. Contrôler l'aimant du bouchon : toute particule métallique visible impose un avis de l'ingénieur transmission.
+4. Remplir par le bouchon latéral jusqu'au débordement.

@@ -1,0 +1,17 @@
+# Géométrie de base — Mistral M26
+
+**Réf. :** SET-M26-BASE  
+**Révision :** D  
+**Date :** 06/02/2026  
+**Véhicule :** Mistral M26  
+
+| Paramètre | Avant | Arrière |
+|---|---|---|
+| Carrossage | −3,8° | −2,6° |
+| Pincement total | 1,0 mm en ouverture | 3,0 mm en fermeture |
+| Chasse | 7,2° | — |
+| Hauteur de caisse | 72 mm | 78 mm |
+| Raideur de ressort | 190 N/mm | 210 N/mm |
+| Barre antiroulis (position) | 3 | 2 |
+
+La différence de hauteur de 6 mm entre l'avant et l'arrière représente le rake de base. La répartition des masses visée est de 46 % sur l'avant.

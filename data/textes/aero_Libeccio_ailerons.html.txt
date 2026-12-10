@@ -1,0 +1,39 @@
+Ailerons avant et arrière — Libeccio L24
+
+## Ailerons avant et arrière — Libeccio L24
+
+Réf.
+
+ : AERO-L24-01  |  
+
+Révision
+
+ : A  |  
+
+Date
+
+ : 22/01/2026  |  
+
+Véhicule
+
+ : Libeccio L24
+
+Élément
+
+Plage
+
+Nominal
+
+Aileron avant (angle)
+
+10° à 26°
+
+20°
+
+Aileron arrière (angle)
+
+22° à 40°
+
+34°
+
+Appui total à 200 km/h : 410 kgf en configuration nominale. Le déséquilibre avant/arrière est ajusté par pas de 1° sur l'aileron avant.

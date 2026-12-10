@@ -1,0 +1,14 @@
+# Emplacement des coupe-circuits
+
+**Réf. :** SEC-KILL-01  
+**Révision :** A  
+**Date :** 02/12/2025  
+**Véhicule :** Toutes  
+
+| Voiture | Coupe-circuit extérieur | Commande pilote |
+|---|---|---|
+| Mistral M26 | Bouton dans le bas du montant de pare-brise, côté droit (triangle bleu) | Interrupteur central du tableau de bord |
+| Sirocco S25 | Arrière du cockpit, côté gauche (triangle bleu) | Bouton sur le volant |
+| Libeccio L24 | Sur l'arceau de sécurité, côté droit (triangle bleu) | Bouton au tableau de bord |
+
+Le coupe-circuit coupe l'allumage, les pompes à carburant et le moteur. Il ne coupe pas le logger, qui reste alimenté 30 secondes.

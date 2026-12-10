@@ -1,0 +1,29 @@
+Drapeaux et signaux de piste
+Réf. : REF-FLG  |  Révision : A  |  Date : 01/12/2025  |  Véhicule : Toutes
+Drapeau
+Signification
+Conduite
+Jaune
+Danger sur la piste
+Ralentir, interdiction de dépasser
+Rouge
+Séance interrompue
+Rentrer lentement aux stands
+Bleu
+Voiture plus rapide derrière
+Laisser passer
+Vert
+Piste libre
+Reprise normale
+Blanc
+Véhicule lent sur la piste
+Prudence
+Noir
+Disqualification
+Rentrer au stand immédiatement
+Jaune à bandes rouges
+Adhérence réduite (huile, eau)
+Prudence
+Damier
+Fin de séance ou de course
+Tour de décélération

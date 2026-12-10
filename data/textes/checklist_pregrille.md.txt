@@ -1,0 +1,19 @@
+# Checklist de pré-grille
+
+**Réf. :** CHK-GRID  
+**Révision :** C  
+**Date :** 27/02/2026  
+**Véhicule :** Toutes  
+
+1. Pressions de pneus contrôlées à la valeur de départ.
+2. Couvertures chauffantes retirées moins de 3 minutes avant la sortie.
+3. Écrous de roue / écrous centraux au couple.
+4. Niveaux huile moteur, boîte, eau contrôlés.
+5. Réservoir de carburant rempli selon la stratégie.
+6. Répartition de freinage sur la valeur de départ.
+7. Coupe-circuit testé.
+8. Extincteur embarqué : manomètre dans le vert.
+9. Harnais et HANS ajustés au pilote.
+10. Radio testée.
+11. Aile arrière sur le cran prévu.
+12. Aucun outil sous ni sur la voiture.

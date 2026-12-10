@@ -1,0 +1,17 @@
+# Purge des freins — Sirocco S25
+
+**Réf. :** PRO-S25-BRK-01  
+**Révision :** A  
+**Date :** 21/01/2026  
+**Véhicule :** Sirocco S25  
+
+| Paramètre | Valeur |
+|---|---|
+| Liquide | DOT 5.1 |
+| Périodicité | toutes les 3 heures de roulage |
+| Couple de la vis de purge | 8 N·m |
+| Pression de purge | 2,0 bar |
+
+1. Purger dans l'ordre : arrière gauche, arrière droit, avant gauche, avant droit.
+2. Purger 300 mL par étrier (circuit carbone).
+3. Contrôler l'étanchéité des raccords après purge.

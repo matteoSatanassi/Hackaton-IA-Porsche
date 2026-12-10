@@ -1,0 +1,13 @@
+# Inspection des arbres de transmission et des joints
+
+**Réf. :** PRO-DRV-01  
+**Révision :** A  
+**Date :** 10/10/2025  
+**Véhicule :** Toutes  
+
+1. Voiture sur vérins, roues déposées.
+2. Contrôler le jeu axial et le jeu des cardans à la main.
+3. Rechercher des traces de fatigue (fissures de surface) à la loupe.
+4. Graisser les cardans avec la graisse ECR-G2.
+
+Toute fissure, même superficielle, impose le remplacement de l'arbre. Contrôle toutes les 2 000 km, et après tout contact avec un rail.

@@ -1,0 +1,16 @@
+# Couvertures chauffantes — réglages et durées
+
+**Réf. :** PRO-TYR-BLK  
+**Révision :** A  
+**Date :** 17/11/2025  
+**Véhicule :** Toutes  
+
+| Voiture | Température de consigne (slick) | Durée minimale |
+|---|---|---|
+| Mistral M26 | 70 °C | 2 h |
+| Sirocco S25 | 80 °C | 2 h |
+| Libeccio L24 | 90 °C | 90 min |
+
+- Durée maximale en couvertures : 4 heures. Au-delà, le pneu est déclassé pour la course.
+- Retirer les couvertures au plus tard 3 minutes avant la sortie des stands.
+- Pneus pluie : pas de couvertures au-dessus de 50 °C.
