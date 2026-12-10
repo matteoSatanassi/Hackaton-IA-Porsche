@@ -1,11 +1,12 @@
 import json, re, numpy as np
 from sentence_transformers import SentenceTransformer
+from stockage import charger_stockage
 
 EMB = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
 SEUIL = 0.25
 
 chunks = [json.loads(l) for l in open("data/chunks.jsonl", encoding="utf-8")]
-V = np.load("data/vectors.npy")
+stockage = charger_stockage()
 modele = SentenceTransformer(EMB)
 TEXTES = [c["texte_index"].lower() for c in chunks]
 
@@ -35,7 +36,7 @@ for g in groupes.values():
 
 def search(q, k=5, categorie=None, voiture=None):
     voiture = voiture or voiture_demandee(q)
-    sem = V @ modele.encode([q], normalize_embeddings=True)[0]
+    sem = stockage.scores_sens(modele.encode([q], normalize_embeddings=True)[0])
     mots = [m for m in re.findall(r"\w+", q.lower()) if len(m) > 3 and m not in VIDES]
     lex = np.array([sum(m[:6] in t for m in mots) / max(len(mots), 1) for t in TEXTES])
     score = 0.7 * sem + 0.3 * lex          # recherche hybride : sens + mots exacts
