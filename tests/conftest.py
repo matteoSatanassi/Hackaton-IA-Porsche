@@ -7,7 +7,8 @@ from pathlib import Path
 import pytest
 
 # Ajouter src/ au path pour importer les modules
-HACKATHON = Path("/home/coder/Hackaton-IA-Porsche")
+# NOUVEAU : chemin calcule a partir de ce fichier -> les tests marchent quel que soit le dossier du clone
+HACKATHON = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(HACKATHON / "src"))
 
 # Changer le répertoire de travail pour que data/ soit trouvé

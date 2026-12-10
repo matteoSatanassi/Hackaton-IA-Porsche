@@ -90,3 +90,53 @@ def test_cas_limite_hors_corpus(search_fn):
             pytest.fail(f"[FAIL] Devrait signaler hors-corpus, obtenu : {result}")
     else:
         print(f"[OK] Hors-corpus → 0 résultat")
+
+
+# ---------------- NOUVEAUX TESTS (branche amelioration) ----------------
+
+def test_top1_top3(questions_ref, search_fn):
+    """Mesure plus exigeante que le recall@5 : bonne source en 1re position et dans le top 3."""
+    top1 = top3 = 0
+    for q in questions_ref:
+        fichiers = [r["fichier"] for r in search_fn(q["question"], k=5).get("resultats", [])]
+        top1 += bool(fichiers) and fichiers[0] in q["sources"]
+        top3 += any(f in q["sources"] for f in fichiers[:3])
+    print(f"\nTop 1 : {top1}/{len(questions_ref)}   Top 3 : {top3}/{len(questions_ref)}")
+
+
+def test_ambiguite_stricte(search_fn):
+    """La pression des pneus depend de la voiture : sans voiture, l'ambiguite DOIT etre signalee."""
+    result = search_fn("Quelle pression pour les pneus ?", k=5)
+    if "ambigu" not in result:
+        pytest.fail(f"[FAIL] Ambiguite non detectee : {[r['voiture'] for r in result.get('resultats', [])]}")
+    print(f"[OK] {result['ambigu']}")
+
+
+def test_revision_recente_avant_ancienne(search_fn):
+    """La rev. C de la purge des freins doit passer devant la rev. B (remplacee)."""
+    fichiers = [r["fichier"] for r in search_fn("Quel liquide de frein et quelle périodicité de purge pour la Mistral ?", k=5)["resultats"]]
+    if "purge_freins_Mistral_revC.pdf" not in fichiers:
+        pytest.fail(f"[FAIL] revC absente : {fichiers}")
+    if "purge_freins_Mistral_revB.pdf" in fichiers and fichiers.index("purge_freins_Mistral_revB.pdf") < fichiers.index("purge_freins_Mistral_revC.pdf"):
+        pytest.fail(f"[FAIL] revB classee avant revC : {fichiers}")
+    print(f"[OK] revC avant revB : {fichiers}")
+
+
+def test_brouillon_apres_procedure_officielle(search_fn):
+    """Le brouillon '120 N.m ??' ne doit pas passer devant la procedure officielle (140 N.m)."""
+    fichiers = [r["fichier"] for r in search_fn("Quel est le couple de serrage des écrous de roue de la Mistral ?", k=5)["resultats"]]
+    officiel = [f for f in ("changement_roues_procedure.html", "couples_serrage_suspension_M26.md") if f in fichiers]
+    if not officiel:
+        pytest.fail(f"[FAIL] procedure officielle absente : {fichiers}")
+    if "brouillon_notes_changement_roue.md" in fichiers and fichiers.index("brouillon_notes_changement_roue.md") < fichiers.index(officiel[0]):
+        pytest.fail(f"[FAIL] brouillon avant la procedure officielle : {fichiers}")
+    print(f"[OK] procedure officielle avant le brouillon : {fichiers}")
+
+
+def test_documents_hors_sujet_ecartes(search_fn):
+    """Les leurres (menu, hotel...) ne doivent pas sortir sans filtre explicite."""
+    result = search_fn("Quel est le menu du traiteur pour l'équipe ?", k=5)
+    hors = [r["fichier"] for r in result.get("resultats", []) if r["categorie"] == "hors_sujet"]
+    if hors:
+        pytest.fail(f"[FAIL] documents hors sujet renvoyes : {hors}")
+    print("[OK] aucun document hors sujet sans filtre")

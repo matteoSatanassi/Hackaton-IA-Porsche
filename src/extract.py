@@ -14,13 +14,29 @@ def lire(p):
         return p.read_text(encoding="utf-8", errors="ignore")
     if ext == ".pdf":
         with fitz.open(p) as d:
-            return "\n\n".join(page.get_text() for page in d)
+            pages = []
+            for page in d:
+                texte = page.get_text()
+                # NOUVEAU : PyMuPDF eclate les tableaux (une cellule par ligne). On les reconstruit
+                # ligne par ligne "a | b | c" pour garder le lien entre une valeur et sa ligne.
+                try:
+                    for tab in page.find_tables().tables:
+                        lignes = [" | ".join((c or "").replace("\n", " ") for c in row) for row in tab.extract()]
+                        texte += "\n\nTableau :\n" + "\n".join(lignes)
+                except Exception:
+                    pass
+                pages.append(texte)
+            return "\n\n".join(pages)
     if ext in (".html", ".htm"):
         soup = BeautifulSoup(p.read_text(encoding="utf-8", errors="ignore"), "html.parser")
         for t in soup(["script", "style"]):
             t.decompose()
         for h in soup.find_all(["h1", "h2", "h3", "h4"]):
             h.string = "## " + h.get_text(" ", strip=True)
+        # NOUVEAU : une ligne de tableau -> "a | b | c" (sinon chaque cellule finit sur sa propre ligne)
+        for tr in soup.find_all("tr"):
+            cellules = [c.get_text(" ", strip=True) for c in tr.find_all(["td", "th"])]
+            tr.replace_with(" | ".join(cellules) + "\n")
         return soup.get_text("\n\n")
     if ext == ".png":
         b64 = base64.b64encode(p.read_bytes()).decode()
@@ -32,33 +48,46 @@ def lire(p):
     return ""
 
 def texte_de(p):
+    # NOUVEAU : seul le PNG est mis en cache (il coute un appel au LLM). Les autres formats sont
+    # relus a chaque fois (rapide) : une amelioration de lire() s'applique donc immediatement.
     c = CACHE / (p.name + ".txt")
-    if c.exists():
+    if p.suffix.lower() == ".png" and c.exists():
         return c.read_text(encoding="utf-8")
     t = lire(p)
     c.write_text(t, encoding="utf-8")
     return t
 
-def decouper(texte, taille=1800):
-    blocs = []
+def decouper(texte, taille=1000):
+    """NOUVEAU : decoupage par SECTION (titre markdown) puis par paragraphes, max ~1000 caracteres.
+    Une section = une unite de sens (une procedure, un tableau) : on ne la melange pas avec la
+    suivante. La section par defaut est la 1re ligne du document (son titre), utile pour les PDF."""
+    lignes = [l for l in texte.splitlines() if l.strip()]
+    titre_doc = lignes[0].strip("#* ").strip() if lignes else ""
+    sections, section, courant = [], titre_doc, []
     for b in re.split(r"\n\s*\n", texte):
         b = b.strip()
-        while len(b) > taille:
-            blocs.append(b[:taille]); b = b[taille:]
-        if b:
-            blocs.append(b)
-    chunks, cur, section, sec_cur = [], "", "", ""
-    for b in blocs:
+        if not b:
+            continue
         m = re.match(r"#{1,4}\s+(.+)", b)
-        if m:
-            section = m.group(1).strip()
-        if cur and len(cur) + len(b) > taille:
-            chunks.append((sec_cur, cur.strip())); cur = ""
-        if not cur:
-            sec_cur = section
-        cur += "\n\n" + b
-    if cur.strip():
-        chunks.append((sec_cur, cur.strip()))
+        if m:                                           # nouveau titre -> nouvelle section
+            if courant:
+                sections.append((section, courant))
+            section, courant = m.group(1).strip(), []
+        courant.append(b)
+    if courant:
+        sections.append((section, courant))
+
+    chunks = []
+    for section, blocs in sections:
+        cur = ""
+        for b in blocs:
+            while len(b) > taille:                      # paragraphe geant : on le coupe
+                chunks.append((section, (cur + "\n\n" + b[:taille]).strip())); cur = ""; b = b[taille:]
+            if cur and len(cur) + len(b) > taille:
+                chunks.append((section, cur.strip())); cur = ""
+            cur += "\n\n" + b
+        if len(cur.strip()) > 40:                       # on ignore un titre seul
+            chunks.append((section, cur.strip()))
     return chunks
 
 stats = []
