@@ -8,6 +8,7 @@ Deux formats d'appel :
   - GET  /ask?q=...&voiture=...&...        -> format attendu par l'interface static/index.html
 """
 import json
+import re
 from pathlib import Path
 
 from fastapi import FastAPI
@@ -23,6 +24,23 @@ PAGE = Path(__file__).resolve().parents[1] / "static" / "index.html"
 # min 0.477, médiane 0.626, max 0.771). Ajustables ici.
 CONFIANCE_HAUTE = 0.60
 CONFIANCE_MOYENNE = 0.45
+
+
+# Une question courte n'est complétée par la précédente que si elle ressemble à une suite
+# (« et pour la Sirocco ? », « même chose pour la S25 »). « salut » ou « merci » ne le sont pas.
+DEBUTS_SUITE = ("et ", "et,", "pour la", "pour le", "pour les", "même chose", "meme chose", "pareil", "aussi")
+NOMS_VOITURES = ("mistral", "sirocco", "libeccio", "m26", "s25", "l24")
+
+
+def sans_voiture(texte):
+    """Retire les noms de voiture d'une question (« ... de la Mistral M26 ? » -> « ... ? »)."""
+    t = re.sub(r"\b(de |pour )?(la |le )?(" + "|".join(NOMS_VOITURES) + r")\b", " ", texte, flags=re.I)
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def est_une_suite(q):
+    t = q.lower().strip()
+    return t.startswith(DEBUTS_SUITE) or any(v in t for v in NOMS_VOITURES)
 
 
 class QuestionRequest(BaseModel):
@@ -71,7 +89,7 @@ def format_interface(rep):
     def source(n, fichier):
         p = par_fichier.get(fichier, {})
         return {"n": n, "fichier": fichier, "section": p.get("section", ""),
-                "voiture": p.get("voiture", ""), "revision": p.get("revision")}
+                "voiture": p.get("voiture", ""), "revision": p.get("revision") or "—"}
 
     # Sources = les documents réellement cités (une seule fois chacun)
     sources = []
@@ -108,6 +126,10 @@ def ask_interface(q: str, voiture: str = "", categorie: str = "", historique: st
         precedents = json.loads(historique)
     except ValueError:
         precedents = []
-    if precedents and len(q.split()) < 6:
-        question = f"{precedents[-1].get('question', '')} {q}".strip()
+    if precedents and len(q.split()) < 6 and est_une_suite(q):
+        precedente = precedents[-1].get("question", "")
+        # Si la suite change de voiture, on retire l'ancienne voiture de la question précédente
+        if any(v in q.lower() for v in NOMS_VOITURES):
+            precedente = sans_voiture(precedente)
+        question = f"{precedente} {q}".strip()
     return format_interface(repondre(question, voiture or None, categorie or None))
